@@ -17,12 +17,12 @@ address, which file is requested and the app's `User-Agent`.
 | `catalogo.json` | the list of the packages of the current release: id, kind, country, date of the data, file name, size compressed and uncompressed, SHA-256 of the compressed file, number of entries, source |
 
 The packages themselves are **attached to the releases** (one release per data date, currently
-[`dati-2026-12-03`](../../releases/tag/dati-2026-12-03)), not stored in the git history. A file's address is
+[`dati-2026-12-23`](../../releases/tag/dati-2026-12-23)), not stored in the git history. A file's address is
 `https://github.com/goranpostolov/GPKineticPublic/releases/download/<release>/<file>`; the app reads
 `https://raw.githubusercontent.com/goranpostolov/GPKineticPublic/main/catalogo.json` and compares the SHA-256 of each package to know
 whether an update is available.
 
-Current release: **dati-2026-12-03**, 129 packages, 493.9 MB compressed in total.
+Current release: **dati-2026-12-23**, 129 packages, 493.9 MB compressed in total.
 
 ## Foods — from Open Food Facts
 
@@ -136,9 +136,9 @@ Source: the GeoPackage of [OpenSkiData](https://openskidata.org) of 2026-10-21, 
 operating downhill run; their operating runs and lifts. Some connections that the data lacks (a train, a walk through a
 village) are added by hand for a few areas.
 
-- `piste-indice.json.gz`: the index of all 4,796 ski areas (334 KB compressed): id, name,
+- `piste-indice.json.gz`: the index of all 4,796 ski areas (365 KB compressed): id, name,
   countries, region, locality, bounding box, number of runs and lifts, and the share of named runs reachable from a
-  start and back;
+  start and back, and the groups of areas connected by runs and lifts (`zone`);
 - `piste-<country>.json.gz`: `{"comprensori": {"<id>": <ski area>}}`, the areas whose **first** country is that
   country (an area across a border is in the file of its first country); `piste-altri` holds the areas without a
   country. A ski area has its runs (`piste`: id, name, difficulty, coordinates) and lifts (`impianti`: id, name, type,

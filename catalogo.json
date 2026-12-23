@@ -1,7 +1,7 @@
 {
  "versione": 1,
- "release": "dati-2026-12-03",
- "pubblicato": "2026-12-03",
+ "release": "dati-2026-12-23",
+ "pubblicato": "2026-12-23",
  "repository": "goranpostolov/GPKineticPublic",
  "pacchetti": [
   {
@@ -1546,9 +1546,9 @@
    "paese": null,
    "dataDati": "2026-10-21",
    "file": "piste-indice.json.gz",
-   "byte": 334306,
-   "byteAperto": 1066139,
-   "sha256": "d94c0f2f003e628f7d2cde51efef41fb80e33dfbc847048040defd6265fdb130",
+   "byte": 364556,
+   "byteAperto": 1142283,
+   "sha256": "8645e79bcfbbaff07e932f8004f4980f8464fbdbab4f1c60fafb61929a7f61a4",
    "voci": 4796,
    "fonte": "Data from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who's On First, © Mapterhorn"
   }
