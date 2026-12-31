@@ -1,8 +1,9 @@
 # GPKinetic public data
 
-Open data packages for the GPKinetic Android app: packaged foods with their barcodes and nutrition values, and ski areas
-with their runs and lifts. Everything here is derived from open databases and is published under the **Open Database
-License (ODbL) 1.0** — see [LICENSE](LICENSE).
+Open data packages for the GPKinetic app: packaged foods with their barcodes and nutrition values, and ski areas with
+their runs and lifts, derived from open databases and published under the **Open Database License (ODbL) 1.0**; and the
+app's own exercise catalogue, under **CC BY 4.0**
+— see [LICENSE](LICENSE).
 
 The app downloads these files only when the user asks for them, after agreeing to the "Downloadable data (GitHub)"
 privacy setting. Nothing is sent to this repository except the request for a file: GitHub receives the device's IP
@@ -13,8 +14,9 @@ address, which file is requested and the app's `User-Agent`.
 | file | what it is |
 |---|---|
 | `README.md` | this page |
-| `LICENSE` | the license of the data (ODbL 1.0) and the attributions |
+| `LICENSE` | the licenses of the data and the attributions |
 | `catalogo.json` | the list of the packages of the current release: id, kind, country, date of the data, file name, size compressed and uncompressed, SHA-256 of the compressed file, number of entries, source |
+| `esercizi.json` | the index of the exercise catalogue: texts, translations and images, with size and SHA-256 |
 
 The packages themselves are **attached to the releases** (one release per data date, currently
 [`dati-2026-12-23`](../../releases/tag/dati-2026-12-23)), not stored in the git history. A file's address is
@@ -215,6 +217,24 @@ village) are added by hand for a few areas.
 | PT | `piste-pt.json.gz` | 1 | 2 KB | 6 KB |
 | ZA | `piste-za.json.gz` | 1 | 1 KB | 4 KB |
 
+## Exercise catalogue — by GPKinetic
+
+Exercises, muscle groups and ready-made workouts, with their images and translations. It is **not** under the ODbL: the
+texts and the images are licensed under **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). Credit:
+"GPKinetic exercise catalogue, https://github.com/goranpostolov/GPKineticPublic, CC BY 4.0".
+
+**The images are made with artificial intelligence** (ChatGPT and Gemini) and then edited. They are not photographs of
+real people, and they are not medical or training advice.
+
+`esercizi.json` is the index: for every file its name, the release it is attached to, its size and its SHA-256. The files
+are attached one by one to their own releases ([`esercizi-2026-12-31`](../../releases/tag/esercizi-2026-12-31)); a new release has only what changed.
+
+| what | files | size |
+|---|---|---|
+| exercises, muscle groups and workouts (`esercizi-base`) | 1 | 3.3 MB |
+| translations, one file per language (`esercizi-<language>`) | 36 | 4.5 MB |
+| images (WebP, transparent background) | 281 | 16.4 MB |
+
 ## 3D model of the muscles — from Z-Anatomy
 
 The 3D model the app uses to show the muscles, published here because its license asks that derived material stay
@@ -233,9 +253,9 @@ cropped and simplified (decimation), regrouped by muscle zone, coloured, and exp
 | `modello-3d/extras.glb` | 545 KB |
 | `modello-3d/zones.json` | 64 KB |
 
-## How the files are made
+## How the foods and ski files are made
 
-From the two public sources above, downloaded by hand (OpenSkiData asks for at most one automated download a day), with
+From their two public sources, downloaded by hand (OpenSkiData asks for at most one automated download a day), with
 the rules written in each section. `catalogo.json` lists the files of the release, with sizes and SHA-256 measured on the
 files themselves.
 
@@ -244,8 +264,9 @@ files themselves.
 - Foods: © Open Food Facts contributors — https://world.openfoodfacts.org — Open Database License (ODbL) 1.0; the
   individual contents of the database under the Database Contents License (DbCL) 1.0.
 - Ski areas: © OpenStreetMap contributors, via OpenSkiData — https://openskidata.org — Open Database License (ODbL) 1.0.
+- Exercise catalogue (`esercizi.json` and the `esercizi-…` releases): © GPKinetic — CC BY 4.0. Images made with artificial intelligence.
 - 3D model of the muscles (`modello-3d/`): adapted from Z-Anatomy — https://github.com/LluisV/Z-Anatomy — CC BY-SA 4.0.
 
-These packages are derived databases: they are published here under the same license, and anyone may use them under
-its terms (attribution, share-alike, keep open). The data comes from volunteers and may be incomplete or wrong: check
+The foods and ski packages are derived databases: they are published here under the same license, and anyone may use them
+under its terms (attribution, share-alike, keep open). Their data comes from volunteers and may be incomplete or wrong: check
 the label of a product, and the ski area's own map before skiing.

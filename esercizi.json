@@ -1,0 +1,1918 @@
+{
+ "formato": 1,
+ "versione": "bbc2b5bffc4c126f",
+ "pubblicato": "2026-12-31",
+ "repository": "goranpostolov/GPKineticPublic",
+ "base": {
+  "file": "esercizi-base.50dcee874bf0.json",
+  "release": "esercizi-2026-12-31",
+  "byte": 3297757,
+  "sha256": "50dcee874bf0f08288389213d1cb1edfcf32fcdc31099da582252943e926dcea"
+ },
+ "lingue": {
+  "be": {
+   "file": "esercizi-be.4c9128436071.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 170471,
+   "sha256": "4c9128436071c456845f0df692426b10f1be31ca4b654433189dda96b3130a89"
+  },
+  "bg": {
+   "file": "esercizi-bg.1fe4fd927a25.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 172181,
+   "sha256": "1fe4fd927a25bf0975d27c19b6bb4aad394f349fa6d380cba6016be5c081104a"
+  },
+  "bs": {
+   "file": "esercizi-bs.a560645d2461.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 106656,
+   "sha256": "a560645d2461a16fc905629fbe215144ce27bae5b79bee1e883256581bab8e6c"
+  },
+  "cnr": {
+   "file": "esercizi-cnr.dbb602ed59ee.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 106676,
+   "sha256": "dbb602ed59eec64e2b523f74e09f26628445ce4e45068dc07da7d4b1d47d7c5f"
+  },
+  "cs": {
+   "file": "esercizi-cs.77155725db40.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 109321,
+   "sha256": "77155725db40dec8bd3f15c30947ba6c678e721ed947a209aaff5118abbb8a0d"
+  },
+  "da": {
+   "file": "esercizi-da.9a9e07709e2b.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 109340,
+   "sha256": "9a9e07709e2bb65369fdc3095d56ac328e2ed0defae361f17840485fa74272a0"
+  },
+  "de": {
+   "file": "esercizi-de.a23dfe47b24a.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 118138,
+   "sha256": "a23dfe47b24a9be26dacabf987f3979bb999222b29a45330404bd8fbba147b69"
+  },
+  "el": {
+   "file": "esercizi-el.10baa5fb62d8.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 180709,
+   "sha256": "10baa5fb62d8b9b3863a10a799559b535350927dbbb529610bb061ff8359cfb6"
+  },
+  "en": {
+   "file": "esercizi-en.4ec829db7fa7.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 109465,
+   "sha256": "4ec829db7fa72064cde37a6f87c26053c5e15eb66bcc3d268f499fea3b54fb4a"
+  },
+  "es": {
+   "file": "esercizi-es.f3d215303d10.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 114531,
+   "sha256": "f3d215303d10620f9f3f087225473097140d6d2b6036de7ef06f755d068d85b8"
+  },
+  "et": {
+   "file": "esercizi-et.b40ccade3356.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 106075,
+   "sha256": "b40ccade33564d25db6e1b73b29a980a822697dd74878e2b17aaba94c387bc9a"
+  },
+  "fi": {
+   "file": "esercizi-fi.c82a7096ce4f.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 112051,
+   "sha256": "c82a7096ce4f95c9aa3e8863f74c3f869b928a0d938a1afb1dd870c8d1420289"
+  },
+  "fo": {
+   "file": "esercizi-fo.5df67172d2ce.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 114651,
+   "sha256": "5df67172d2ce3eb0655643039040749f7af7438ee349842f441c3948dabaeade"
+  },
+  "fr": {
+   "file": "esercizi-fr.a30a006b4277.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 117969,
+   "sha256": "a30a006b42772f122828d15b5357e3d5c05b5eb164313e763feef4e340bff1e8"
+  },
+  "ga": {
+   "file": "esercizi-ga.d99dc7831935.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 125103,
+   "sha256": "d99dc78319355eba73ac3a22d0f59aa48514c7042cad24ed485001a342447816"
+  },
+  "hr": {
+   "file": "esercizi-hr.b60088032191.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 106778,
+   "sha256": "b600880321912cdbfab5e0f4da7e076a16416b356663c68c4e15a43e574f0650"
+  },
+  "hu": {
+   "file": "esercizi-hu.bccb4becdd64.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 117963,
+   "sha256": "bccb4becdd6480277654855134ce1df98238fde8c7558049fd6dac2e7852c112"
+  },
+  "is": {
+   "file": "esercizi-is.75cdccb6933c.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 118419,
+   "sha256": "75cdccb6933c41facf00d9ca9fe037b064f66d994b41a1232c3f5d5fbb564649"
+  },
+  "it": {
+   "file": "esercizi-it.37c598ccaa26.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 111862,
+   "sha256": "37c598ccaa26330f7608d9d3b11fe3fb98996c63a9299b8858f38175f612280e"
+  },
+  "lt": {
+   "file": "esercizi-lt.e648309a8447.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 113230,
+   "sha256": "e648309a8447a443166680ace38d1e5fb48b681ded059102ff573c1e9565dfcb"
+  },
+  "lv": {
+   "file": "esercizi-lv.3267c28d3bfc.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 113977,
+   "sha256": "3267c28d3bfcf9bdf2f9a6c46fae86c0ef98209261dbde83973ce6fbb3c4d546"
+  },
+  "mk": {
+   "file": "esercizi-mk.a18104369cfb.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 172854,
+   "sha256": "a18104369cfbbb703ff87d962797f4464b63004d5637e5502a4e01e331e630c1"
+  },
+  "mt": {
+   "file": "esercizi-mt.e106484c98bf.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 116778,
+   "sha256": "e106484c98bf3de8543a595e3d5af155e239e876e8a91bc1a04aab1f0a75f9eb"
+  },
+  "nb": {
+   "file": "esercizi-nb.ab43f202c4b4.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 107555,
+   "sha256": "ab43f202c4b4b24ff211fcfa1457f67e15464d11e06ca7ab14ccd0cc95ea85d8"
+  },
+  "nl": {
+   "file": "esercizi-nl.d33507019237.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 113167,
+   "sha256": "d33507019237eab957893b5d3dc1e105988580a1b24f215cdd0c0ede95e37e3c"
+  },
+  "pl": {
+   "file": "esercizi-pl.3f957aaa2752.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 114464,
+   "sha256": "3f957aaa27527c9fb1799c6a4df134de6ad6c67fc2b90487689684ff7eeabf52"
+  },
+  "pt": {
+   "file": "esercizi-pt.eb44e16bf851.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 113107,
+   "sha256": "eb44e16bf85108b72983ba6342ebfda82cbcb410f2047c823396d89e7f6f30a1"
+  },
+  "ro": {
+   "file": "esercizi-ro.c378b029e27e.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 116822,
+   "sha256": "c378b029e27e674b8a73af91aaa92c5ee595ab7f866e70852d46effd815d02a3"
+  },
+  "ru": {
+   "file": "esercizi-ru.b55245143432.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 165154,
+   "sha256": "b552451434324c83470af0d5714fd3d82454a43c08e8c5d328a319d5de5f0b92"
+  },
+  "sk": {
+   "file": "esercizi-sk.770c81128748.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 109377,
+   "sha256": "770c81128748b2d4f80c1264ad1a758bba246ce44e7241db8770500c6a9461ef"
+  },
+  "sl": {
+   "file": "esercizi-sl.8aabed9999d5.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 105589,
+   "sha256": "8aabed9999d5fddcf4d3dc874981760cb6103dea7924b66a395e26461a5e2a35"
+  },
+  "sq": {
+   "file": "esercizi-sq.75e1cc73271f.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 117412,
+   "sha256": "75e1cc73271f17bd7a11e22f8cd3ba0433031ad2b77fcabd028c9cf85a0c7bd3"
+  },
+  "sr": {
+   "file": "esercizi-sr.47595c5cd983.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 158575,
+   "sha256": "47595c5cd9830802c3eed9435af9b8d4086ac072a657827bd853820aff4fd404"
+  },
+  "sv": {
+   "file": "esercizi-sv.cd5a84da9dd8.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 112193,
+   "sha256": "cd5a84da9dd8e821314bc4a4d629a08ba91a6e40265f1b746e128e1305690f76"
+  },
+  "tr": {
+   "file": "esercizi-tr.80c2c7af8ef1.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 108787,
+   "sha256": "80c2c7af8ef1b675ec27f40bd62afcf4bfead49c53eef22c0f2912be949d26b4"
+  },
+  "uk": {
+   "file": "esercizi-uk.988be2deec57.json",
+   "release": "esercizi-2026-12-31",
+   "byte": 167215,
+   "sha256": "988be2deec572294c7f555ce58f223f7369330190d66fd919e54ff6fe2a0253c"
+  }
+ },
+ "figure": {
+  "0001-squat-con-bilanciere.webp": {
+   "file": "0001-squat-con-bilanciere.4daf269a9962.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 72176,
+   "sha256": "4daf269a996244cca9ec323c1c8e4cbcaada166bdd25389875fd621b7ef40dd4"
+  },
+  "0002-leg-press-45.webp": {
+   "file": "0002-leg-press-45.1999f127e892.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 86038,
+   "sha256": "1999f127e8923d26db959096f84c1a5d9f9027188d322583f574c68e35eaca12"
+  },
+  "0003-leg-extension.webp": {
+   "file": "0003-leg-extension.ca588bee2d72.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49342,
+   "sha256": "ca588bee2d72d5d0af9b6bc79e38172bec8f199bf99cd7e99e07684af690634d"
+  },
+  "0004-affondi-camminati-manubri.webp": {
+   "file": "0004-affondi-camminati-manubri.faaa317fbec2.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42654,
+   "sha256": "faaa317fbec26cf6a63975ff2a05b33ce5cc9d181612fb220d71d661297155b5"
+  },
+  "0005-stacco-rumeno-bilanciere.webp": {
+   "file": "0005-stacco-rumeno-bilanciere.2619b14fd557.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 66522,
+   "sha256": "2619b14fd5576fddfba4239e2ec3077b0b162b2f2594e42919eb8bf26b150297"
+  },
+  "0006-stacco-rumeno-manubri.webp": {
+   "file": "0006-stacco-rumeno-manubri.a97e987dc20f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57976,
+   "sha256": "a97e987dc20f56d033b5451be78f6d3d12adcf88f97bfca6f561330fca529eb5"
+  },
+  "0007-leg-curl-sdraiato.webp": {
+   "file": "0007-leg-curl-sdraiato.001c40bcb371.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 65268,
+   "sha256": "001c40bcb37131e5332bf60b6098ddfce0f773c257fd4fc72814d18f111f2aa1"
+  },
+  "0008-leg-curl-da-seduto.webp": {
+   "file": "0008-leg-curl-da-seduto.f4b93785aec0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 89916,
+   "sha256": "f4b93785aec095f85e24f7782bb0402fc0789d112b5d34125fe13ce0218e893f"
+  },
+  "0009-calf-raise-in-piedi.webp": {
+   "file": "0009-calf-raise-in-piedi.c8cfc19a322e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 37066,
+   "sha256": "c8cfc19a322e0ee0ada9559b74d570f481a6a39a4160507593abe667bc8856ce"
+  },
+  "0010-calf-raise-da-seduto.webp": {
+   "file": "0010-calf-raise-da-seduto.03934b0d19ee.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 60748,
+   "sha256": "03934b0d19ee9397f8a0a435a36b9967f6e0a70c0282da24cb248b2eef4b9fcc"
+  },
+  "0011-calf-raise-alla-pressa.webp": {
+   "file": "0011-calf-raise-alla-pressa.e6c604d0bca4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 77512,
+   "sha256": "e6c604d0bca48edc754edd321b89369e6332c371e426fcb4adfcfb38b79a3502"
+  },
+  "0012-panca-piana-bilanciere.webp": {
+   "file": "0012-panca-piana-bilanciere.f323b98328cb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64052,
+   "sha256": "f323b98328cbdf62806cc8c902e8b2ae436ac88b726128baf74d82fcb6b8a51a"
+  },
+  "0013-panca-inclinata-manubri.webp": {
+   "file": "0013-panca-inclinata-manubri.4c937fd6b216.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 74264,
+   "sha256": "4c937fd6b2167f497fbcc4ebbc705e523d70cbe088ed6354bee4856252ced327"
+  },
+  "0015-lat-machine-presa-prona.webp": {
+   "file": "0015-lat-machine-presa-prona.7bf09fdd77bc.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64554,
+   "sha256": "7bf09fdd77bc34fe1ddd0c6f5d48ac96c23aa1b79e5cb7d499709d7d2efeb0e8"
+  },
+  "0016-lat-machine-presa-v.webp": {
+   "file": "0016-lat-machine-presa-v.616d1a753cbd.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 79556,
+   "sha256": "616d1a753cbd2ed0923b2a6095e5a5849aba0c931ef76008348e90b4b1582a06"
+  },
+  "0017-rematore-con-bilanciere.webp": {
+   "file": "0017-rematore-con-bilanciere.bec765aae48b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 58474,
+   "sha256": "bec765aae48bfd77b4010f107437b376cce280b0fabfd581099923588990fee6"
+  },
+  "0018-rematore-bilanciere-supino.webp": {
+   "file": "0018-rematore-bilanciere-supino.334b2a5547bf.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 55666,
+   "sha256": "334b2a5547bf72381ff0e315c4e1275a85e21c3c3a5dcb0126129bb2cc8f4338"
+  },
+  "0019-pulley-basso-presa-stretta.webp": {
+   "file": "0019-pulley-basso-presa-stretta.a94aa851c9ec.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 79154,
+   "sha256": "a94aa851c9ec47f9b6c9dbadd290f78314f72cf9fa5347dd23bc203727d45a03"
+  },
+  "0020-military-press-da-seduto.webp": {
+   "file": "0020-military-press-da-seduto.e1f8d7276912.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 76856,
+   "sha256": "e1f8d72769128b46dabfe42e9bd9b5e51a8560dd59f6f4829f8c804ea8d0794d"
+  },
+  "0021-alzate-avanti-due-manubri.webp": {
+   "file": "0021-alzate-avanti-due-manubri.404c19172596.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 50738,
+   "sha256": "404c19172596fa67bcdcbe338945e3b0f853b9d79bbb19bdf153b3b198fa3f94"
+  },
+  "0022-alzate-laterali-manubri.webp": {
+   "file": "0022-alzate-laterali-manubri.f34cf0562119.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42684,
+   "sha256": "f34cf056211978c396bc3753eed91dd8349994be081199a75e1c202463f60224"
+  },
+  "0023-alzate-laterali-cavo-basso.webp": {
+   "file": "0023-alzate-laterali-cavo-basso.95f886567422.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 67310,
+   "sha256": "95f886567422e1f141d635f23a29a923605d1e24051f52a86b447c444d3572ff"
+  },
+  "0024-face-pull-ai-cavi.webp": {
+   "file": "0024-face-pull-ai-cavi.1af6763b1a5c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 46804,
+   "sha256": "1af6763b1a5cfafd8e1933723a25a4ff125ef602c78a0fc278dc5fe43b7dbcc4"
+  },
+  "0025-curl-bilanciere-ez.webp": {
+   "file": "0025-curl-bilanciere-ez.1a2a016986ee.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 47718,
+   "sha256": "1a2a016986ee66ecba00a4f92acc95de7f4ffca67609b2760ec9f706ff6bb720"
+  },
+  "0026-curl-panca-inclinata-45.webp": {
+   "file": "0026-curl-panca-inclinata-45.445bca95accb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49828,
+   "sha256": "445bca95accb54818356b21bc74230fae5e09c4648b1cc85c9789e8365deb868"
+  },
+  "0027-hammer-curl-manubri.webp": {
+   "file": "0027-hammer-curl-manubri.3355de0817e6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42288,
+   "sha256": "3355de0817e6b7990b7a2cea2e2f2c2329b9cfccac613a6a96fe44e62a6b5e1a"
+  },
+  "0028-french-press-panca-piana.webp": {
+   "file": "0028-french-press-panca-piana.1ccfbc7faba6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 50688,
+   "sha256": "1ccfbc7faba637baea9e9bf64ccf12c6be663ee07f8c8f62d3f20c6bebf76b92"
+  },
+  "0029-extension-sopra-testa-cavo.webp": {
+   "file": "0029-extension-sopra-testa-cavo.1ae1dc654892.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 50490,
+   "sha256": "1ae1dc6548924b0ad5ab8e2286accaa9099eed4222f668f40e3eacfe9397ba63"
+  },
+  "0030-pushdown-cavo-alto.webp": {
+   "file": "0030-pushdown-cavo-alto.5a383e4ceeee.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 50902,
+   "sha256": "5a383e4ceeeee73c5e52c79420d68974caa0c0876876e21bbaccf27796c9e756"
+  },
+  "0031-crunch-su-fitball.webp": {
+   "file": "0031-crunch-su-fitball.dfb74665b764.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 44386,
+   "sha256": "dfb74665b76445e2c51603e58c0cd80bd52a84eae2017aa6ab65a22738c3ab33"
+  },
+  "0032-reverse-crunch-panca.webp": {
+   "file": "0032-reverse-crunch-panca.39d65396b048.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 47750,
+   "sha256": "39d65396b04836bf08addd3368093c4816fa8f49e2ec4bd40df33e3c31d1cce7"
+  },
+  "0033-plank-addominale.webp": {
+   "file": "0033-plank-addominale.1defbb8a5381.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 33876,
+   "sha256": "1defbb8a53816c8bf3412f96dc4e42c14acbf78666e9610bc3d14d449fefa10a"
+  },
+  "0034-spinte-con-due-manubri-su-panca-piana.webp": {
+   "file": "0034-spinte-con-due-manubri-su-panca-piana.6c05b5d20a3d.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 48016,
+   "sha256": "6c05b5d20a3dc6710e13cc4fd6a8b1e34b047ddd36f69c7eaa9b521573c97593"
+  },
+  "0035-curl-due-manubri-in-piedi.webp": {
+   "file": "0035-curl-due-manubri-in-piedi.0fd2131f7c6c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41468,
+   "sha256": "0fd2131f7c6c951ee32e3a5bf7271098bbfec11c7feb9b0af10f0e46105a7f44"
+  },
+  "0036-curl-due-manubri-da-seduto.webp": {
+   "file": "0036-curl-due-manubri-da-seduto.80aa612e4633.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 56024,
+   "sha256": "80aa612e46333f0caecdee13926a5bfba2d508dd5e81283ee61944dc2f83ce4a"
+  },
+  "0037-iperestensione-lombare.webp": {
+   "file": "0037-iperestensione-lombare.2d7306e88e0e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42082,
+   "sha256": "2d7306e88e0e17fd1cc2c3997f0023ac57ab818d3c21ed5070ead5d603b1ba4c"
+  },
+  "0038-crunch-a-terra.webp": {
+   "file": "0038-crunch-a-terra.39aa1d1a81e5.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 35674,
+   "sha256": "39aa1d1a81e57c86d9819f521d76ec9c5a49fd40d3742cf94985643b9d74c000"
+  },
+  "0039-leg-raise-a-terra.webp": {
+   "file": "0039-leg-raise-a-terra.d3c7c6a80d6f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 28638,
+   "sha256": "d3c7c6a80d6f9b8ec38a30366e892a3101843a504899f3e132f9b79295f37110"
+  },
+  "0040-planche-lean.webp": {
+   "file": "0040-planche-lean.3ffea4356020.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 48688,
+   "sha256": "3ffea43560208c9eecab0c7d2aebff6780aea2cff87ae930f596b5c7ef34877b"
+  },
+  "0041-planche-tuck.webp": {
+   "file": "0041-planche-tuck.8e016ed750e0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 58800,
+   "sha256": "8e016ed750e0b6b36cef21280d3ab8f25188f0a28f05678b0ce908d562b8d24d"
+  },
+  "0042-planche-tuck-avanzata.webp": {
+   "file": "0042-planche-tuck-avanzata.179a7ea8e05f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 48824,
+   "sha256": "179a7ea8e05fc77f6e560eb69d500eed0bfddb5470667f1914d1d4c93cf4673d"
+  },
+  "0043-planche-straddle.webp": {
+   "file": "0043-planche-straddle.7b025aff8da3.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 39554,
+   "sha256": "7b025aff8da3cc181e77e231690a297fae7ac743bfe21d68476e71ee23adc156"
+  },
+  "0044-planche-completa.webp": {
+   "file": "0044-planche-completa.db70794ab09b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 36048,
+   "sha256": "db70794ab09b104c71c9dd58452507e9f59f3e54a7529e3a85f043176fec834d"
+  },
+  "0045-dragon-flag.webp": {
+   "file": "0045-dragon-flag.2cbd4785fc12.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 38248,
+   "sha256": "2cbd4785fc128220acf445b090bb2ed0ea136fb524c88b0f867b07f5b50d8117"
+  },
+  "0046-front-lever-tuck.webp": {
+   "file": "0046-front-lever-tuck.a873b3a9e843.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49868,
+   "sha256": "a873b3a9e84333f54fc725de98254bbc634ca862a1b0478004310fe01d55373e"
+  },
+  "0047-front-lever-tuck-avanzato.webp": {
+   "file": "0047-front-lever-tuck-avanzato.f9ecf308afc7.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 44444,
+   "sha256": "f9ecf308afc7316bbd6d43e0af4f6e1e265737fc574053c2ee1860bbe4f54a37"
+  },
+  "0048-front-lever-a-una-gamba.webp": {
+   "file": "0048-front-lever-a-una-gamba.15efccf215f6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42382,
+   "sha256": "15efccf215f61a96a1edbe0ae31a0c611e596329134887f4ee3e4be0da435d30"
+  },
+  "0049-front-lever-straddle.webp": {
+   "file": "0049-front-lever-straddle.6867c4acb44e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 44610,
+   "sha256": "6867c4acb44e790a302e8c5087be363f103145cfc1eef3b874590f06a06653f1"
+  },
+  "0050-front-lever-completo.webp": {
+   "file": "0050-front-lever-completo.cfbc4b1a3bdb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 51654,
+   "sha256": "cfbc4b1a3bdb91e5cf8d37c869c4c7c6bef435a6c97610a76164f38c6d5ac865"
+  },
+  "0051-human-flag-verticale-assistita.webp": {
+   "file": "0051-human-flag-verticale-assistita.356ef947608a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 52094,
+   "sha256": "356ef947608a62c02807b9737b46ac4472dd5442f1109f81f8dd50e60033a056"
+  },
+  "0052-human-flag-tuck.webp": {
+   "file": "0052-human-flag-tuck.986fe62190e9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 47702,
+   "sha256": "986fe62190e95d305dc1112748fb860e0c20ae18311cfb0432f7b8ede0050505"
+  },
+  "0053-human-flag-tuck-avanzata.webp": {
+   "file": "0053-human-flag-tuck-avanzata.264d6fa927da.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 45474,
+   "sha256": "264d6fa927dab388a2f880554017bdcb2080d759b616d9a03419c12efd3b7ce8"
+  },
+  "0054-human-flag-straddle.webp": {
+   "file": "0054-human-flag-straddle.be1f658dd257.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 45888,
+   "sha256": "be1f658dd25733262ceb9b28ada6c51c8541a2a9d08bbc0114cfb2a7c2167cd8"
+  },
+  "0055-human-flag-completa.webp": {
+   "file": "0055-human-flag-completa.426eae17330f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49394,
+   "sha256": "426eae17330fffb4ebf524a0bcc4e6a2afe92d6e61d076f62ced3fd60cc1c6a0"
+  },
+  "0056-stacco-da-terra.webp": {
+   "file": "0056-stacco-da-terra.731c6826965f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 58408,
+   "sha256": "731c6826965f28bf95c48232701c54dda36ec0a0d6eb0320f40ccfe3863191e7"
+  },
+  "0057-stacco-sumo.webp": {
+   "file": "0057-stacco-sumo.d604d1bd336a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57690,
+   "sha256": "d604d1bd336a75e6a239b3cc683ba493ae1a181b7718de34537f1d59e1b4aa35"
+  },
+  "0058-goblet-squat.webp": {
+   "file": "0058-goblet-squat.91673ce00cca.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49596,
+   "sha256": "91673ce00ccac2229f1177e111c08c723979758d889c6f3ad3dfd605e8b7a694"
+  },
+  "0059-hack-squat-alla-macchina.webp": {
+   "file": "0059-hack-squat-alla-macchina.b6b8aec4926b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 79864,
+   "sha256": "b6b8aec4926ba38b398826595368ff21063601cca5f5e599677517f28eedddf1"
+  },
+  "0060-leg-press-orizzontale.webp": {
+   "file": "0060-leg-press-orizzontale.f088ac57b5fb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 67864,
+   "sha256": "f088ac57b5fb6fbfabdb4baef9f2b1fc35edc491c9afe1e7fbf70a558d1fcd20"
+  },
+  "0061-affondi.webp": {
+   "file": "0061-affondi.3a3dd6ad5d27.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 48768,
+   "sha256": "3a3dd6ad5d2750cee9410885d4da0cdc8c6fd5692d257d6a9ff99e0be78efec2"
+  },
+  "0062-affondi-con-manubri.webp": {
+   "file": "0062-affondi-con-manubri.1f211b81c27a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49940,
+   "sha256": "1f211b81c27a8ba3d81cc80780a362edd0e84920b61cde87fa34e6ceae2946f5"
+  },
+  "0063-affondi-bulgari-con-manubri.webp": {
+   "file": "0063-affondi-bulgari-con-manubri.522f0dad9aa3.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 56032,
+   "sha256": "522f0dad9aa32d2c13c70fd3027f702f8798e4be64a3a6e29d69dcb859dcbdf1"
+  },
+  "0064-glute-bridge.webp": {
+   "file": "0064-glute-bridge.99fed146dd5c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 43418,
+   "sha256": "99fed146dd5c3a908d66264a1e292e418ae1dbc1f634bd20b124554dab33ccce"
+  },
+  "0065-hip-thrust-con-bilanciere.webp": {
+   "file": "0065-hip-thrust-con-bilanciere.75d680157fee.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 53396,
+   "sha256": "75d680157feeb202695ae1de70b91fa4099ccb3f3b851ddf54278cb68b2fcc7c"
+  },
+  "0066-panca-inclinata-bilanciere.webp": {
+   "file": "0066-panca-inclinata-bilanciere.c64891951ab1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 81256,
+   "sha256": "c64891951ab1d4a2fbebeaed95c83fe3a28f5181ccca72b6ccb740e0f59abc6b"
+  },
+  "0067-panca-declinata-bilanciere.webp": {
+   "file": "0067-panca-declinata-bilanciere.0e9529b6acf3.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 71470,
+   "sha256": "0e9529b6acf3e57faf4f4df3f6a2d5a767b2d5250b8ab7494e5a401b5b2fe4d1"
+  },
+  "0068-panca-declinata-manubri.webp": {
+   "file": "0068-panca-declinata-manubri.f5e4812428e0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 73662,
+   "sha256": "f5e4812428e0f9fa2c2a8be3a404e5d785aafcd0b411901289f2abea0bccf138"
+  },
+  "0069-croci-su-panca-piana-con-manubri.webp": {
+   "file": "0069-croci-su-panca-piana-con-manubri.b01057da8885.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49356,
+   "sha256": "b01057da88858c9f74fcc13e7ae5f1f6103abfabf2455783afce93168329a079"
+  },
+  "0070-croci-ai-cavi-in-piedi.webp": {
+   "file": "0070-croci-ai-cavi-in-piedi.7a48c9a09e83.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 66156,
+   "sha256": "7a48c9a09e83aba03581128d2bad78acbc914162eb3e53e875390f2ba55d0ede"
+  },
+  "0071-piegamenti-sulle-braccia.webp": {
+   "file": "0071-piegamenti-sulle-braccia.fe1cc9a41c13.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 34762,
+   "sha256": "fe1cc9a41c13cc74fe9637b1fd3d241ad3d7e9500a09984a4fed8821f1e69632"
+  },
+  "0072-dip-su-panca.webp": {
+   "file": "0072-dip-su-panca.788145e753d4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 48452,
+   "sha256": "788145e753d44142821134a8e596dad512fd84c77f64ca787f489b579e30ec1e"
+  },
+  "0073-adductor-machine.webp": {
+   "file": "0073-adductor-machine.dea5ad36bc3c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 75520,
+   "sha256": "dea5ad36bc3cf3a5ce6eeafe24d9b398ad72c0d1e37071ad779b3cb571eac7d9"
+  },
+  "0074-trazioni-alla-sbarra.webp": {
+   "file": "0074-trazioni-alla-sbarra.586983d83d41.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 55148,
+   "sha256": "586983d83d41bb12361c9751560f53960cff2ddfc2d177d3d67b9f8beeb75ccf"
+  },
+  "0075-rematore-con-manubri.webp": {
+   "file": "0075-rematore-con-manubri.cf17b54dcd5a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 67832,
+   "sha256": "cf17b54dcd5a8245be0a0ae57e9c5ccb1c9fe186f421c4f54c6af6df6a6e6bd4"
+  },
+  "0076-rematore-singolo.webp": {
+   "file": "0076-rematore-singolo.04bb678f41d2.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 74290,
+   "sha256": "04bb678f41d25ecc4da2d0b341935ea24cf61717cc85b43ea908ec688def43ab"
+  },
+  "0077-scrollate-con-bilanciere.webp": {
+   "file": "0077-scrollate-con-bilanciere.33ec241876b8.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 65568,
+   "sha256": "33ec241876b8bf62eebbc9829822aa190ce0052fc9b9316761b0002cec12eec2"
+  },
+  "0078-scrollate-con-manubri.webp": {
+   "file": "0078-scrollate-con-manubri.bc007d2077ee.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57892,
+   "sha256": "bc007d2077ee024c797c04f7e5a53522e1423842423262d57453497fabfb6f9f"
+  },
+  "0079-curl-con-bilanciere.webp": {
+   "file": "0079-curl-con-bilanciere.4db07cabb4c9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64558,
+   "sha256": "4db07cabb4c97b2227b73036f9e8e3a9b257e58b78bfa9eebb410c1be4877967"
+  },
+  "0080-curl-bilanciere-panca-scott.webp": {
+   "file": "0080-curl-bilanciere-panca-scott.f6de256924f5.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 75806,
+   "sha256": "f6de256924f5915d3d54ce81b2adaec589925af8dcab820b9d891393704f7e15"
+  },
+  "0081-curl-bilanciere-ez-panca-scott.webp": {
+   "file": "0081-curl-bilanciere-ez-panca-scott.170ae02ef74f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 79358,
+   "sha256": "170ae02ef74fcf8742332d81c12a4ad879b1d14ab7bca0c3c32a74b7b1b3cc72"
+  },
+  "0082-panca-a-presa-stretta.webp": {
+   "file": "0082-panca-a-presa-stretta.bb2907e3a3f0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 77632,
+   "sha256": "bb2907e3a3f0ae632ad942c2d73a0ef1025bba10676cde61e3c5b4a803d3053a"
+  },
+  "0083-kickback-tricipiti.webp": {
+   "file": "0083-kickback-tricipiti.7ed6fc66c0b4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 59638,
+   "sha256": "7ed6fc66c0b45ae420efb6669ec9908b1a9aafa02061a1db09b4f040bf859e06"
+  },
+  "0084-estensione-tricipiti-con-manubrio.webp": {
+   "file": "0084-estensione-tricipiti-con-manubrio.dc9be90feb9d.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 46148,
+   "sha256": "dc9be90feb9dad36d0c00d72fe83b25a014bb8652375362a987a8264d0c61451"
+  },
+  "0085-russian-twist.webp": {
+   "file": "0085-russian-twist.ed7f3f67ac16.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 44714,
+   "sha256": "ed7f3f67ac1627a7dd38031c192781799d4e302ba925284f11a5d7023e4f6001"
+  },
+  "0086-plank-laterale.webp": {
+   "file": "0086-plank-laterale.210988e08471.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 38288,
+   "sha256": "210988e08471880646b798a8ef807b8c6ac43973115ad067fd966e3d6c60b53a"
+  },
+  "0087-shoulder-press-con-manubri.webp": {
+   "file": "0087-shoulder-press-con-manubri.22d61def6452.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 71578,
+   "sha256": "22d61def6452fe355f056f7d1eeab3bdae8060747289c261649c27f6431abea6"
+  },
+  "0088-affondo-dinamico-con-estensione-dell-anca.webp": {
+   "file": "0088-affondo-dinamico-con-estensione-dell-anca.baeb3135d151.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 43550,
+   "sha256": "baeb3135d1519f0c27a1f9d31e8ca13c67566db27e87d69768d97ad557225676"
+  },
+  "0089-affondo-dinamico-con-rotazione-del-busto.webp": {
+   "file": "0089-affondo-dinamico-con-rotazione-del-busto.8161c737f1cc.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42780,
+   "sha256": "8161c737f1cc41f131338fab565513f01ea3e4f43743f6d4334a7d38629df675"
+  },
+  "0090-aperture-del-torace-con-le-braccia.webp": {
+   "file": "0090-aperture-del-torace-con-le-braccia.973ab8c2fcde.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 58588,
+   "sha256": "973ab8c2fcde4b55beb16ed81b73efd1fcf5fe7fc1b9db160aef44300e28fa2a"
+  },
+  "0091-butterfly-stretch.webp": {
+   "file": "0091-butterfly-stretch.cf701ed721a5.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 46226,
+   "sha256": "cf701ed721a533e398ae87a04b6475bcac18bcf8d73ef1260c6242ad308bae4d"
+  },
+  "0092-cat-cow-dinamico.webp": {
+   "file": "0092-cat-cow-dinamico.7de11ee79533.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 36406,
+   "sha256": "7de11ee7953307e763d39ab88c3757e2c53eb5fa7d94bf30a81a315c60b226bf"
+  },
+  "0093-child-s-pose.webp": {
+   "file": "0093-child-s-pose.2e89d4c18d6f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 36156,
+   "sha256": "2e89d4c18d6f60628804c93657e52d36acd1ea6b983f15cadae5baed69ca6d66"
+  },
+  "0094-circonduzioni-delle-braccia.webp": {
+   "file": "0094-circonduzioni-delle-braccia.a524ed460a27.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 74826,
+   "sha256": "a524ed460a27f196343cf4206112871dfda79df6e09000f2771b9d331f41c24c"
+  },
+  "0095-cossack-squat-dinamico.webp": {
+   "file": "0095-cossack-squat-dinamico.a658fd6997ca.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40268,
+   "sha256": "a658fd6997cafdae06774513d9f46a41135bd9c42f6585a176fd85592f2803e8"
+  },
+  "0096-figura-4-da-sdraiati.webp": {
+   "file": "0096-figura-4-da-sdraiati.5941a38a4a9f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 37480,
+   "sha256": "5941a38a4a9fc62d9cd0b46d7248f76eb014ff7385fc6adbeb231d29e750bb5c"
+  },
+  "0097-inchworm.webp": {
+   "file": "0097-inchworm.62d49b82ff6d.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40130,
+   "sha256": "62d49b82ff6db5260adf24768e51ea6b6369415d705dda2154bbce6aa70c8d72"
+  },
+  "0098-mobilita-della-caviglia-in-affondo.webp": {
+   "file": "0098-mobilita-della-caviglia-in-affondo.c67f003e9c34.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 46600,
+   "sha256": "c67f003e9c34bdc3b02789f773742b1e900cdb5043999f3bf0e02cacaaa3e021"
+  },
+  "0099-pigeon-stretch.webp": {
+   "file": "0099-pigeon-stretch.ed5b9aee603c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 39112,
+   "sha256": "ed5b9aee603c9e5c000d5e3dbaa01104bf3c9af38f75edaa5f812d64a3846b62"
+  },
+  "0100-ponte-dell-anca-dinamico.webp": {
+   "file": "0100-ponte-dell-anca-dinamico.ab59e47cdb94.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 29394,
+   "sha256": "ab59e47cdb949b4951baeb34115bfb5673d535a2337af6c8dbca60bec84ece59"
+  },
+  "0101-rotazione-lombare-da-sdraiati.webp": {
+   "file": "0101-rotazione-lombare-da-sdraiati.da51fdbeb0dc.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 36594,
+   "sha256": "da51fdbeb0dc63afa9429ce3165725540b920ccfb15517ddc410ebefa8a684d3"
+  },
+  "0102-rotazioni-del-busto.webp": {
+   "file": "0102-rotazioni-del-busto.9852ed9f02cf.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 46234,
+   "sha256": "9852ed9f02cf7a1a29f25dd16e8878fd5e753808fada75835cf4f871065c70f1"
+  },
+  "0103-slanci-frontali-delle-gambe.webp": {
+   "file": "0103-slanci-frontali-delle-gambe.6bd223718eb1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41244,
+   "sha256": "6bd223718eb1ad443553cfbf4e0cb832819f22eb9b880803d65df5d53a7f5a94"
+  },
+  "0104-slanci-laterali-delle-gambe.webp": {
+   "file": "0104-slanci-laterali-delle-gambe.d05ca74e5001.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 43884,
+   "sha256": "d05ca74e5001274e251a8fff86b7285a71e2b49d01a27937ea34e8aa722dbf96"
+  },
+  "0105-squat-profondo-dinamico.webp": {
+   "file": "0105-squat-profondo-dinamico.dd936ca0285e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 43160,
+   "sha256": "dd936ca0285e93845316b01f7684ad6f5a4dca762ddfedc62416be5f8ebf5791"
+  },
+  "0106-stretching-degli-adduttori-da-seduti.webp": {
+   "file": "0106-stretching-degli-adduttori-da-seduti.91f72a5d7104.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40898,
+   "sha256": "91f72a5d71040279061a0eb529836ca222b7953a2d4a8c2e6d2f26aef14b828d"
+  },
+  "0107-stretching-dei-femorali-da-seduti.webp": {
+   "file": "0107-stretching-dei-femorali-da-seduti.3c0aafebe4d1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42232,
+   "sha256": "3c0aafebe4d1d0c504b46583c107799c00eab0eeacfc980b593c092f79f37b98"
+  },
+  "0108-stretching-del-deltoide-posteriore.webp": {
+   "file": "0108-stretching-del-deltoide-posteriore.7a8463d2738b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 38848,
+   "sha256": "7a8463d2738b6033d4fbcf26ea3d0d98cdb5ad74e90fb5a152d1c5b64c1ac970"
+  },
+  "0109-stretching-del-dorsale-in-ginocchio.webp": {
+   "file": "0109-stretching-del-dorsale-in-ginocchio.e74f4a5186ba.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41676,
+   "sha256": "e74f4a5186ba4d8d39fdec8951a49c809d13413f9d86d86cd6ee011d2b502ba4"
+  },
+  "0110-stretching-del-flessore-dell-anca-in-affondo.webp": {
+   "file": "0110-stretching-del-flessore-dell-anca-in-affondo.e1762ecdb744.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41788,
+   "sha256": "e1762ecdb74496951fb18fd1b7c5f0413bd3a9cced24f3d212484a2393af7d13"
+  },
+  "0111-stretching-del-pettorale-alla-parete.webp": {
+   "file": "0111-stretching-del-pettorale-alla-parete.bc8b93bec17c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41916,
+   "sha256": "bc8b93bec17c9a5a0d2cfa347bdd8a4060f5595ecceaff0799acb4cd7cf14ccd"
+  },
+  "0112-stretching-del-polpaccio-al-muro.webp": {
+   "file": "0112-stretching-del-polpaccio-al-muro.3d951b166a0f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 43506,
+   "sha256": "3d951b166a0ffba574a410ad1038320c18a67fd07e2d8f4c5643ac522d14d3f1"
+  },
+  "0113-stretching-del-quadricipite-in-piedi.webp": {
+   "file": "0113-stretching-del-quadricipite-in-piedi.16112bd834cf.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 43182,
+   "sha256": "16112bd834cf4529ff3231f1df9fb6d236d0dccdd011787d83fc9416a430de48"
+  },
+  "0114-stretching-del-trapezio-superiore.webp": {
+   "file": "0114-stretching-del-trapezio-superiore.a43d320e45df.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 38766,
+   "sha256": "a43d320e45dfbba54129f30810739630ab396083e80a17b1c9b211501209d780"
+  },
+  "0115-stretching-del-tricipite-sopra-la-testa.webp": {
+   "file": "0115-stretching-del-tricipite-sopra-la-testa.13787f6a3be8.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 32776,
+   "sha256": "13787f6a3be84c63ec01ab2e18525c0b1446c7fd1c096a694cecb18aa39be464"
+  },
+  "0116-talloni-ai-glutei-dinamici.webp": {
+   "file": "0116-talloni-ai-glutei-dinamici.8fd3112de9d9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 68494,
+   "sha256": "8fd3112de9d9642b8148efd717c7966d80f85fcd9dd5408ce8b36b4289314000"
+  },
+  "0117-world-s-greatest-stretch.webp": {
+   "file": "0117-world-s-greatest-stretch.468354c48458.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40218,
+   "sha256": "468354c4845876075a205bd6718751cb9015c845c3e5738c0caedb9dc9ca09a7"
+  },
+  "0118-estensione-dell-anca-al-cavo-basso.webp": {
+   "file": "0118-estensione-dell-anca-al-cavo-basso.f1a9343cd9e1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 21298,
+   "sha256": "f1a9343cd9e17c5f525182c6561473ffca12a94f37ba6d829b6245360322427a"
+  },
+  "0119-ab-wheel-rollout-ruota-addominale.webp": {
+   "file": "0119-ab-wheel-rollout-ruota-addominale.e8922aaf898f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42790,
+   "sha256": "e8922aaf898fca62cf49902802891ccb8d5b3e3c47738b29773c92eb41496a0a"
+  },
+  "0120-abduzione-dell-anca-alla-macchina.webp": {
+   "file": "0120-abduzione-dell-anca-alla-macchina.87e0f487efc6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 71774,
+   "sha256": "87e0f487efc688881ae54d6290801a0c48ef8ad0e1943096210b5aa65bf2d50b"
+  },
+  "0121-adduzione-dell-anca-al-cavo.webp": {
+   "file": "0121-adduzione-dell-anca-al-cavo.2deb3aeb0b7f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 75106,
+   "sha256": "2deb3aeb0b7f445a8a7b86b11e50f2a74a3917902b0f076bb6abab46246c4231"
+  },
+  "0122-affondo-laterale-con-manubrio.webp": {
+   "file": "0122-affondo-laterale-con-manubrio.7d4600862a02.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 33734,
+   "sha256": "7d4600862a023076c580e36f03aec02fec885d0923b0c052ab30b6c8567325fa"
+  },
+  "0123-alzate-laterali-alla-macchina.webp": {
+   "file": "0123-alzate-laterali-alla-macchina.c47a32883563.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 73806,
+   "sha256": "c47a328835635fef61bf685decdd8e88b5f37f2d749f263919734f8fa256f415"
+  },
+  "0124-bird-dog.webp": {
+   "file": "0124-bird-dog.743eb60792ca.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 36034,
+   "sha256": "743eb60792ca12b28018de96e574c83246432563789f12410cf7a195ad94c97f"
+  },
+  "0125-bulgarian-split-squat-al-multipower.webp": {
+   "file": "0125-bulgarian-split-squat-al-multipower.04613a7e61de.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 99436,
+   "sha256": "04613a7e61ded0ba94306442ab8ec9b7930b128482b0162432e9cf6821861379"
+  },
+  "0126-bus-driver-con-disco.webp": {
+   "file": "0126-bus-driver-con-disco.2d374c425315.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49870,
+   "sha256": "2d374c425315b3ffd9a45786c8c4a33798a0c0605a125280604f40fa449b62be"
+  },
+  "0127-calf-raise-alla-macchina.webp": {
+   "file": "0127-calf-raise-alla-macchina.a0b75bcf4685.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 52588,
+   "sha256": "a0b75bcf468516aecf170b64b0f026466d3a0b4ccfce43231fcec5e5167f76f6"
+  },
+  "0128-chest-press-alla-macchina.webp": {
+   "file": "0128-chest-press-alla-macchina.2ae0cfd87f32.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 74890,
+   "sha256": "2ae0cfd87f329b7faf0c9fe239c1457e88954352beb6a3e4434691a72799f924"
+  },
+  "0129-curl-a-martello-al-cavo.webp": {
+   "file": "0129-curl-a-martello-al-cavo.85c918cf69ec.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 61760,
+   "sha256": "85c918cf69ecb869ddfa221e5548eb21138f9762885ac8735a67001cd0382ae1"
+  },
+  "0130-dip-parallele.webp": {
+   "file": "0130-dip-parallele.420892007d16.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41488,
+   "sha256": "420892007d16a2b1d18ec6f23e49b477f19812c20a7ff49e137319698e81c34a"
+  },
+  "0131-dip-tricipiti.webp": {
+   "file": "0131-dip-tricipiti.aba605f4c217.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 38958,
+   "sha256": "aba605f4c21744a8ead94ef5fe4b720f7d4073c92d58689976aa1da123a306d7"
+  },
+  "0132-front-squat-con-bilanciere.webp": {
+   "file": "0132-front-squat-con-bilanciere.8b737102d857.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 61864,
+   "sha256": "8b737102d8574529afd393c6d5586df6bdc5e71dee813b310debe2e715fc01c5"
+  },
+  "0133-glute-kickback-alla-macchina.webp": {
+   "file": "0133-glute-kickback-alla-macchina.2978f7f2cbce.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 51876,
+   "sha256": "2978f7f2cbceb96a57a99566c07922c913e0fdfdc74bf04116ccb98f58cc6ff9"
+  },
+  "0134-good-morning-con-bilanciere.webp": {
+   "file": "0134-good-morning-con-bilanciere.ef1f9961c396.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40870,
+   "sha256": "ef1f9961c39694e4473acdd2f67651c1e1607739c6c2a75fc8014eceec859256"
+  },
+  "0135-hanging-leg-raise-leg-raise-alla-sbarra.webp": {
+   "file": "0135-hanging-leg-raise-leg-raise-alla-sbarra.de9ee644d524.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40692,
+   "sha256": "de9ee644d52459a8c1ab7324e869af8228c12920b70b03d10c16415fb4867914"
+  },
+  "0136-hip-thrust-alla-macchina.webp": {
+   "file": "0136-hip-thrust-alla-macchina.d614d682d702.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 52068,
+   "sha256": "d614d682d70213a909c2de39d6ca8e176e6e56f44ef532bbef17201983e9d996"
+  },
+  "0137-jm-press.webp": {
+   "file": "0137-jm-press.fbebf7487c3a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 62318,
+   "sha256": "fbebf7487c3a18c4b3f0e3c070a5c0c825aa91951233b0e10e6a809fd2aea0be"
+  },
+  "0138-jefferson-curl.webp": {
+   "file": "0138-jefferson-curl.4b816d7531ce.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 33698,
+   "sha256": "4b816d7531ce2fb1cdd5e5e66830ce6b193b8a923c772feb2ac183096b43c031"
+  },
+  "0139-landmine-press.webp": {
+   "file": "0139-landmine-press.d1051ce0ef44.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 47310,
+   "sha256": "d1051ce0ef44ab5c600936b3aeea6b5880b567f0bb4d919fcedd2ee13e3355e4"
+  },
+  "0140-lat-machine-presa-stretta-supina.webp": {
+   "file": "0140-lat-machine-presa-stretta-supina.0276613f6226.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 79106,
+   "sha256": "0276613f62264ab0a202271c84106ff1fe8c974444e03e7cf045195d1d5f5b9e"
+  },
+  "0141-muscle-up-alla-sbarra.webp": {
+   "file": "0141-muscle-up-alla-sbarra.1706add6d3a3.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 32788,
+   "sha256": "1706add6d3a39636dae762f49634f556675c8df45659e451d92833c6921ba9a7"
+  },
+  "0142-nordic-hamstring-curl.webp": {
+   "file": "0142-nordic-hamstring-curl.f35c16f81cd5.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 51802,
+   "sha256": "f35c16f81cd5516772b1a990f2c2de1f28f8fb4c1d2db0a7525dffb10aeae97d"
+  },
+  "0143-pallof-press-ai-cavi.webp": {
+   "file": "0143-pallof-press-ai-cavi.82857237b4f0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 47136,
+   "sha256": "82857237b4f060c24b2338ac07e054357fbb5c5238ffe6f20a3494c7c9529d38"
+  },
+  "0144-panca-orizzontale-alla-macchina.webp": {
+   "file": "0144-panca-orizzontale-alla-macchina.67199f44b4bf.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 68560,
+   "sha256": "67199f44b4bf8fcdbbef8981616253fd92a51c654b7e5a9383649dcb7047dc6e"
+  },
+  "0145-pec-deck.webp": {
+   "file": "0145-pec-deck.f5313693c004.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 62394,
+   "sha256": "f5313693c004981c662966578518cf71cd31a47aa55068c5511e0aecbaa46f59"
+  },
+  "0146-pistol-squat.webp": {
+   "file": "0146-pistol-squat.5cc8bc86845c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 35902,
+   "sha256": "5cc8bc86845c3e68fd3e5e56002884dc5920682e571f6625b1f067f5191a7165"
+  },
+  "0147-plate-push-out.webp": {
+   "file": "0147-plate-push-out.b0e5f248b789.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41686,
+   "sha256": "b0e5f248b7898cdc25563233ac9f156df93dd23ef9987f64c74fc50e57ae3836"
+  },
+  "0148-pull-through-al-cavo.webp": {
+   "file": "0148-pull-through-al-cavo.403d15243c9f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 51692,
+   "sha256": "403d15243c9f6226929eb0e3d68c11e919f876a5f73c4100201c8dfa1ffa5e8d"
+  },
+  "0149-pullover-al-cavo-alto-con-braccia-tese.webp": {
+   "file": "0149-pullover-al-cavo-alto-con-braccia-tese.2a36a74d1f73.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 67792,
+   "sha256": "2a36a74d1f73993df80e8cb0d103188ce17b1cb704460b7979529d60c9f75b2f"
+  },
+  "0150-pullover-con-manubrio.webp": {
+   "file": "0150-pullover-con-manubrio.abd848dce1fb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 45764,
+   "sha256": "abd848dce1fbe9626ea352ea4b96ea7d6273dfc7d907914ec11c697122facf82"
+  },
+  "0151-piegamenti-a-diamante.webp": {
+   "file": "0151-piegamenti-a-diamante.2acbee02d7a0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 48528,
+   "sha256": "2acbee02d7a0d754597d9e03d7fcf9021098984ff2239e901017462c3962f5f5"
+  },
+  "0152-rematore-meadows-meadows-row.webp": {
+   "file": "0152-rematore-meadows-meadows-row.c02009727d83.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 55074,
+   "sha256": "c02009727d836484baa1ee8fbf0ffbde0ffea82bd7324d4cff756a710480a56b"
+  },
+  "0153-rematore-al-multipower.webp": {
+   "file": "0153-rematore-al-multipower.cef7f37943a2.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 66284,
+   "sha256": "cef7f37943a2cab487752f3aff8692928a5b7a4b3d47ce7e04e1b9f7cd8b4d12"
+  },
+  "0154-reverse-fly-alla-macchina.webp": {
+   "file": "0154-reverse-fly-alla-macchina.48a605735261.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 72918,
+   "sha256": "48a60573526187a1a55147f0cca5668e17c1e8ce16f0ec256fa84373a8b3c127"
+  },
+  "0155-affondo-all-indietro.webp": {
+   "file": "0155-affondo-all-indietro.1cc932191554.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 59230,
+   "sha256": "1cc932191554beede57e52f753f0a00d533f4dd851195fb7cfe26e6944216284"
+  },
+  "0156-seal-row.webp": {
+   "file": "0156-seal-row.1aba5431bab0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54766,
+   "sha256": "1aba5431bab051b0be87eaad77ed3171e8925adff541d1d9aae5406329916522"
+  },
+  "0157-sissy-squat.webp": {
+   "file": "0157-sissy-squat.ff527fa7ad41.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 55130,
+   "sha256": "ff527fa7ad4152b167899be823eb63059ebb8725f5764288e9ac6cd177829e01"
+  },
+  "0158-spider-curl-con-manubri.webp": {
+   "file": "0158-spider-curl-con-manubri.4fca3e91ae83.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57076,
+   "sha256": "4fca3e91ae837dc841dcc750ae888cacf6fbc3bf10b8eb14f7875d60d0780547"
+  },
+  "0159-stacco-a-gambe-tese-con-manubri.webp": {
+   "file": "0159-stacco-a-gambe-tese-con-manubri.e51a319bd4f4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 45964,
+   "sha256": "e51a319bd4f461a79ecf8ea6cf89780a46f7c3b6f54992d77ced76771b96472b"
+  },
+  "0160-step-down.webp": {
+   "file": "0160-step-down.b12af6aa74b2.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 48618,
+   "sha256": "b12af6aa74b2c13531158856a60d19ab9905ea0bce384e91f1beba96a62e8f5b"
+  },
+  "0161-step-up-con-manubri.webp": {
+   "file": "0161-step-up-con-manubri.8291eae47b0c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57650,
+   "sha256": "8291eae47b0c7a4fa20fcf0c5acbfdc23e862cc6a4351b16c5417870da071ebb"
+  },
+  "0162-straight-arm-pulldown.webp": {
+   "file": "0162-straight-arm-pulldown.721b4835bdb3.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 50016,
+   "sha256": "721b4835bdb3c9e57cfea60d63066d78446bd584ac7ee1c7d2d0f3a127e1cfd7"
+  },
+  "0163-svend-press-con-piastra.webp": {
+   "file": "0163-svend-press-con-piastra.a6940f433504.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 27944,
+   "sha256": "a6940f43350499034d8a2f71b07ebac8d32fd1604929b1571d282856506fb1e3"
+  },
+  "0164-t-bar-row-con-bilanciere.webp": {
+   "file": "0164-t-bar-row-con-bilanciere.8485d5fe0e5c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 47930,
+   "sha256": "8485d5fe0e5c4e6eec836682952d7fd212a98074eac96621f11db2ade7c16cb5"
+  },
+  "0165-tate-press.webp": {
+   "file": "0165-tate-press.6e0a3b8ccd8e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 56346,
+   "sha256": "6e0a3b8ccd8eec96009183630a20205b356f2229297920447c7b0769eb4ff667"
+  },
+  "0166-zercher-squat.webp": {
+   "file": "0166-zercher-squat.d458eee35953.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 45438,
+   "sha256": "d458eee35953729fd8a3a999101385c4933ac8f1c4f457ccfaac8dc1ad7dd991"
+  },
+  "0167-zottman-curl.webp": {
+   "file": "0167-zottman-curl.ca8a6e59f7bf.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57444,
+   "sha256": "ca8a6e59f7bf423d8e773bca280625bdd341e6663c983d9a623c6a922a477388"
+  },
+  "0168-air-bike.webp": {
+   "file": "0168-air-bike.e6dc1f590271.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 98740,
+   "sha256": "e6dc1f590271968566ed8bdf866774b1f9943bb4c32c8ceb7a7f0b726aa4bd4c"
+  },
+  "0169-arnold-press-con-manubri.webp": {
+   "file": "0169-arnold-press-con-manubri.24f1b61f57ca.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 76560,
+   "sha256": "24f1b61f57caf718d1e72394604fdd3fa478bcc1b7977038d144fe9f45d95842"
+  },
+  "0170-arnold-press-con-manubri-da-seduto.webp": {
+   "file": "0170-arnold-press-con-manubri-da-seduto.132ab6708916.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 77088,
+   "sha256": "132ab6708916d9efbd5efd9a2885a99b1d864dbefcd52e2ba1bdf2036e79fcce"
+  },
+  "0171-battle-rope.webp": {
+   "file": "0171-battle-rope.cb67a179f84f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 68906,
+   "sha256": "cb67a179f84fab8121edee11a2428e1b7a131186e073aa198c4f4f22edfd7530"
+  },
+  "0172-box-jump.webp": {
+   "file": "0172-box-jump.373ae7088fec.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49186,
+   "sha256": "373ae7088fecaf7e6362f3732b0c124a02f57911ccb724a5aba0fba888a4c1ff"
+  },
+  "0173-bulgarian-split-squat-con-piede-anteriore-rialzato.webp": {
+   "file": "0173-bulgarian-split-squat-con-piede-anteriore-rialzato.765d98a4ad3d.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54418,
+   "sha256": "765d98a4ad3dede5391ed2055cd7dc2656b742f175d2c44a317123e3d238c435"
+  },
+  "0174-burpee.webp": {
+   "file": "0174-burpee.f3db440a0bb6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42644,
+   "sha256": "f3db440a0bb64c9fb067782f3eb9a8228f46b85130ead6ff2abe217d26c3435d"
+  },
+  "0175-pull-through-al-cavo-a-una-gamba.webp": {
+   "file": "0175-pull-through-al-cavo-a-una-gamba.0e387152ea9a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54192,
+   "sha256": "0e387152ea9a43de9e00234fa1b21c6a2e6c15f90bf2338e535a828de9f582b8"
+  },
+  "0176-panca-a-presa-stretta-con-manubri.webp": {
+   "file": "0176-panca-a-presa-stretta-con-manubri.9b7888ed668c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40292,
+   "sha256": "9b7888ed668cabc50c4dbde6fdb9c7f3e29f56ba46dc7d84f9e5d291e2551214"
+  },
+  "0177-curl-concentrato-con-manubrio.webp": {
+   "file": "0177-curl-concentrato-con-manubrio.74d1beebebc7.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54964,
+   "sha256": "74d1beebebc733cad6f9a323b04190f4f797bda41b1ecaae80e3e5faeb6dba43"
+  },
+  "0178-corda-per-saltare.webp": {
+   "file": "0178-corda-per-saltare.36f65ab6c1c6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 66128,
+   "sha256": "36f65ab6c1c6a75bbeb407445ae5314474267d406312705f590790e1fb3b607f"
+  },
+  "0179-corsa-all-aperto.webp": {
+   "file": "0179-corsa-all-aperto.de12cadf7ce6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 98452,
+   "sha256": "de12cadf7ce6a1a41a69dad1d874b7d8cc7e2c4d868becfee00090c12aec3101"
+  },
+  "0180-corsa-a-scatti.webp": {
+   "file": "0180-corsa-a-scatti.963033705fd1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 56880,
+   "sha256": "963033705fd1c673dbaf738b2a0eaa78e4bc4416574fc4e233a2dd64da1d3bda"
+  },
+  "0181-cross-body-curl-con-manubrio.webp": {
+   "file": "0181-cross-body-curl-con-manubrio.be4b8d3d218f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 71324,
+   "sha256": "be4b8d3d218fb62a87079ba7bb7f1f188a26254aa429a2e8716eee2176563e72"
+  },
+  "0182-cuban-press-con-manubri.webp": {
+   "file": "0182-cuban-press-con-manubri.1e61fece1be2.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 83860,
+   "sha256": "1e61fece1be23c950f7aa78dfe4a12905d3cc26aa1b60d23fb4eb0406da9c742"
+  },
+  "0183-curl-a-presa-neutra-su-panca-inclinata.webp": {
+   "file": "0183-curl-a-presa-neutra-su-panca-inclinata.1cfa03c06782.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 56226,
+   "sha256": "1cfa03c06782fd9c11b54b10bd2b5b016fea6648e825492534747db2f32542c8"
+  },
+  "0184-curl-a-presa-prona-su-panca-inclinata.webp": {
+   "file": "0184-curl-a-presa-prona-su-panca-inclinata.1426c46f7f0b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54026,
+   "sha256": "1426c46f7f0b167cb99a2f05a795a8abae0bfd8e999ce7cf3c884ca986892c8f"
+  },
+  "0185-curl-a-un-braccio-su-panca-inclinata.webp": {
+   "file": "0185-curl-a-un-braccio-su-panca-inclinata.876b5eb52197.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54142,
+   "sha256": "876b5eb52197d999f97676980e82de0071ba850e32dc500316a93e7bc73056d9"
+  },
+  "0186-curl-concentrato-a-martello.webp": {
+   "file": "0186-curl-concentrato-a-martello.55d930282c27.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 56110,
+   "sha256": "55d930282c27c2729b795c585b71bb007969554b9cc4b8193b0166f3f4b81d6c"
+  },
+  "0187-curl-su-panca-scott-con-manubrio.webp": {
+   "file": "0187-curl-su-panca-scott-con-manubrio.f24f57a97d63.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 51842,
+   "sha256": "f24f57a97d6370ae04eff97f31090fdd3cb85882df7de33e5d425c16d39548ff"
+  },
+  "0188-cyclette.webp": {
+   "file": "0188-cyclette.92fbf898a0f6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 76040,
+   "sha256": "92fbf898a0f61db6ade5e8c3935c9931cc9c09d490df11bffa70c8ea0a75e69f"
+  },
+  "0189-cyclist-squat-con-bilanciere.webp": {
+   "file": "0189-cyclist-squat-con-bilanciere.8ecfe2072330.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 58434,
+   "sha256": "8ecfe2072330df2f7a779a8dbb552a58fd8760e5aedb22c2900e4897e7347c51"
+  },
+  "0190-cyclist-squat.webp": {
+   "file": "0190-cyclist-squat.bae9e1e56144.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 31600,
+   "sha256": "bae9e1e56144bc2d627c71ade7d9f4e76d309920fc2fe6088d49573d135957c5"
+  },
+  "0191-drag-curl-con-manubri.webp": {
+   "file": "0191-drag-curl-con-manubri.67bb3f552301.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40240,
+   "sha256": "67bb3f552301a93dd74fcffbb6ec83495f5edcda1f1248b939a648b33fe3fa78"
+  },
+  "0192-rematore-con-manubri-su-panca-inclinata.webp": {
+   "file": "0192-rematore-con-manubri-su-panca-inclinata.539071864654.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 58482,
+   "sha256": "539071864654dc679aac4ecd720303af40cd1edf984d66d1c9b31fd16b3b369d"
+  },
+  "0193-floor-press-con-manubri-a-presa-stretta.webp": {
+   "file": "0193-floor-press-con-manubri-a-presa-stretta.192ae9be2f74.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 34202,
+   "sha256": "192ae9be2f74fa9c4de887804347f8f46a6373a61989876fbecd63b1fec71f38"
+  },
+  "0194-hip-thrust-con-manubrio-a-una-gamba.webp": {
+   "file": "0194-hip-thrust-con-manubrio-a-una-gamba.11c5e76cc451.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 46692,
+   "sha256": "11c5e76cc4510382fba213a16dab84c4e74e00ecce982b1b7e5e13ae17f7b24c"
+  },
+  "0195-step-down-con-manubri.webp": {
+   "file": "0195-step-down-con-manubri.922a4331bef6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54492,
+   "sha256": "922a4331bef6ed5194edefb74f88f784658b6f820e08ec908e5a08576813993d"
+  },
+  "0196-ellittica.webp": {
+   "file": "0196-ellittica.7bb119e4b2d9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 76420,
+   "sha256": "7bb119e4b2d9636d3b3b5761b4ced612dde0ee52152683a81116a6ca34947ab2"
+  },
+  "0197-estensione-tricipite-a-un-braccio-da-sdraiato.webp": {
+   "file": "0197-estensione-tricipite-a-un-braccio-da-sdraiato.019b347dfd2f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40398,
+   "sha256": "019b347dfd2f98c94d8196e7c4eba687bb15cacd259d5ed76a23d0f8891f538d"
+  },
+  "0198-estensione-tricipite-a-un-braccio-da-seduto.webp": {
+   "file": "0198-estensione-tricipite-a-un-braccio-da-seduto.14557c1695a4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 33548,
+   "sha256": "14557c1695a4f64dac3ba5c747c589bc7f003affaddadf7e4a988993646d750d"
+  },
+  "0199-estensione-tricipite-a-un-braccio-su-panca-inclinata.webp": {
+   "file": "0199-estensione-tricipite-a-un-braccio-su-panca-inclinata.f9c9616d1ef8.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 44376,
+   "sha256": "f9c9616d1ef8756722ddeef5ab8d2d58365aaa3754b9989269ec3e8363bd30db"
+  },
+  "0200-split-squat-con-piede-anteriore-rialzato.webp": {
+   "file": "0200-split-squat-con-piede-anteriore-rialzato.4a85a40f7d1e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 54824,
+   "sha256": "4a85a40f7d1e872d7105b278eea18348325c4f8b0be268f01caa737896a34517"
+  },
+  "0201-glute-ham-raise.webp": {
+   "file": "0201-glute-ham-raise.5aefb16f88e4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57112,
+   "sha256": "5aefb16f88e4bedd307b638a8363ab2ab52f64f71b72b4c16b062458282cbf12"
+  },
+  "0202-hack-squat-con-bilanciere.webp": {
+   "file": "0202-hack-squat-con-bilanciere.d1a6c28ea424.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42696,
+   "sha256": "d1a6c28ea4249958cad74993a8003e589d301351348f8b415eb4c46f5164b0a0"
+  },
+  "0203-hip-thrust-alla-macchina-a-una-gamba.webp": {
+   "file": "0203-hip-thrust-alla-macchina-a-una-gamba.33441f74eed9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 59618,
+   "sha256": "33441f74eed9dff7707bd1c9cf26d01d3007689c2f1c7b8a7d9d11b8d4a30b4f"
+  },
+  "0204-hip-thrust-a-una-gamba.webp": {
+   "file": "0204-hip-thrust-a-una-gamba.c60de591f19e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 41630,
+   "sha256": "c60de591f19e1fe034175af70775e595e5fdde52640e1307d1634c02e5055bdb"
+  },
+  "0205-jumping-jack.webp": {
+   "file": "0205-jumping-jack.f6e43d1d2fc1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 59528,
+   "sha256": "f6e43d1d2fc1efc9ad297984107f410cb864edccc77832f97bcf80b45a715842"
+  },
+  "0206-kettlebell-swing.webp": {
+   "file": "0206-kettlebell-swing.0e43be08d376.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 38516,
+   "sha256": "0e43be08d376925002646d8ef1407e80d9dbba1a5d010d90fc5fe7fd28a47ed0"
+  },
+  "0207-leg-press-verticale.webp": {
+   "file": "0207-leg-press-verticale.39218dfc00fe.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 71478,
+   "sha256": "39218dfc00fe2bba7738b080322bed2ebbdac483f9bb1515b221e1edb80c4257"
+  },
+  "0208-mountain-climber.webp": {
+   "file": "0208-mountain-climber.d85afd891ae1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49104,
+   "sha256": "d85afd891ae1c2e929ac4ea1a97d00bb2de791d2ad930598843350200c1ddb8a"
+  },
+  "0209-floor-press-con-bilanciere.webp": {
+   "file": "0209-floor-press-con-bilanciere.9a2e6dd66c3c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 46096,
+   "sha256": "9a2e6dd66c3c5799ea1a32d15f8987920d276141b5d7b0e4565f3b06f0b3255e"
+  },
+  "0210-panca-inclinata-alla-smith-machine.webp": {
+   "file": "0210-panca-inclinata-alla-smith-machine.1dfe93d2eb50.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 88560,
+   "sha256": "1dfe93d2eb50154bdfdb6d0e1f1607b3734dbb4ff283ba729ad253e9e53b8adc"
+  },
+  "0211-pendulum-squat.webp": {
+   "file": "0211-pendulum-squat.c62007b515c5.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 80028,
+   "sha256": "c62007b515c59c04085e0d8cc05e5779789b8e1622f2970cb816a611479dd433"
+  },
+  "0212-reverse-curl-con-manubri.webp": {
+   "file": "0212-reverse-curl-con-manubri.e8e60e76bbf1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 40104,
+   "sha256": "e8e60e76bbf1917261070198947cefc42a721135ef030935346cbc6e542bd69e"
+  },
+  "0213-reverse-hack-squat.webp": {
+   "file": "0213-reverse-hack-squat.4214e390befa.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 68238,
+   "sha256": "4214e390befafca122f79d8c818a716047c89c88c613be3ff2e14a740f99fabc"
+  },
+  "0214-reverse-nordic-curl.webp": {
+   "file": "0214-reverse-nordic-curl.22286551f7f4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 30756,
+   "sha256": "22286551f7f44a757c5bf124754048132d70d1d03736348de81294e232ac5161"
+  },
+  "0215-safety-bar-squat.webp": {
+   "file": "0215-safety-bar-squat.f9ab40bda613.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 84032,
+   "sha256": "f9ab40bda613f2d47ce84368cc055b57857c796c6b25e3eb760a35765d890feb"
+  },
+  "0216-leg-press-a-una-gamba.webp": {
+   "file": "0216-leg-press-a-una-gamba.1ae7a21664f9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 75370,
+   "sha256": "1ae7a21664f9948f64764f9b35da9b9fecce1aff85a7011c7978fc6b1482b408"
+  },
+  "0217-skierg.webp": {
+   "file": "0217-skierg.6ab817aa8ae7.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 73842,
+   "sha256": "6ab817aa8ae798b80f9bd09bfe47e5b7c15c29d6c9fe0b840b55373b4f364779"
+  },
+  "0218-skull-crusher-alternato-con-manubri.webp": {
+   "file": "0218-skull-crusher-alternato-con-manubri.6428a886efd6.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 24614,
+   "sha256": "6428a886efd658f3624ab6e7929efed5323232aa55a8252f78fbc07fe2cabab9"
+  },
+  "0219-skull-crusher-con-manubri.webp": {
+   "file": "0219-skull-crusher-con-manubri.c99d9c9c04fd.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 50808,
+   "sha256": "c99d9c9c04fdfabe9013d5b9c8231ea5114e87da8e5385a04bc023221a5c8e98"
+  },
+  "0220-sled-pull.webp": {
+   "file": "0220-sled-pull.22fdbac5db4b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 53026,
+   "sha256": "22fdbac5db4b65414ff8a71635e5d42ec7a86cd92533826709c7e26ffb766885"
+  },
+  "0221-sled-push.webp": {
+   "file": "0221-sled-push.375ef00c635c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 47516,
+   "sha256": "375ef00c635cc100411d3cd4fa46f64d2efb85e863382195b57091d2ccefef2c"
+  },
+  "0222-squat-alla-smith-machine.webp": {
+   "file": "0222-squat-alla-smith-machine.9c586e57f4c0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 84792,
+   "sha256": "9c586e57f4c0a4c4fb36f088ef9e6e790f40e783d05ff496f2856a2376b5782b"
+  },
+  "0223-stair-climber.webp": {
+   "file": "0223-stair-climber.81d41fdab45f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 81340,
+   "sha256": "81d41fdab45f7aabdf61b28c7f57cf48420dd0ecd640d4c2bac06c8d82927663"
+  },
+  "0224-stepper.webp": {
+   "file": "0224-stepper.6227cc2d51e1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 83292,
+   "sha256": "6227cc2d51e1314e0f868fc1d661f697bde2d6978fc6600a718b434071f915cc"
+  },
+  "0225-curl-con-manubri-da-sdraiato.webp": {
+   "file": "0225-curl-con-manubri-da-sdraiato.6b7a2af1f6b1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49546,
+   "sha256": "6b7a2af1f6b10c8dde47ca4a1b86973b6508083f287fe0d9d0ebe676f5d05f1b"
+  },
+  "0226-tapis-roulant-camminata-in-salita.webp": {
+   "file": "0226-tapis-roulant-camminata-in-salita.157c03d9a2c9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 76326,
+   "sha256": "157c03d9a2c91510625b38c8cc8eb8a31d53ab214a14c4bb7ec1bb6e70c2e84c"
+  },
+  "0227-tapis-roulant-corsa.webp": {
+   "file": "0227-tapis-roulant-corsa.33d29aa1dcbf.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 89036,
+   "sha256": "33d29aa1dcbf91042274627ecd15c8fcccb454d4b36ef3a4a9096ac458d13819"
+  },
+  "0228-tapis-roulant-in-salita-corsa.webp": {
+   "file": "0228-tapis-roulant-in-salita-corsa.a8fac0957331.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 81838,
+   "sha256": "a8fac09573312b6c2726252726d31afbbc83410e5b124f9e85128802b73b7fa1"
+  },
+  "0229-vogatore.webp": {
+   "file": "0229-vogatore.d3a76d96ceab.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 57362,
+   "sha256": "d3a76d96ceab235b2b8cf8dd41353eaa1a1b8bb57ba040c9d091134d16794465"
+  },
+  "0230-waiter-curl-con-manubrio.webp": {
+   "file": "0230-waiter-curl-con-manubrio.e7a46e1665df.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 39540,
+   "sha256": "e7a46e1665df28a3c881531d887a15c957a5b79be26cf792b1b6e3e77db81cbb"
+  },
+  "0231-crunch-con-torsione-alla-panca-per-iperestensioni.webp": {
+   "file": "0231-crunch-con-torsione-alla-panca-per-iperestensioni.5ff304f1c5b4.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 53336,
+   "sha256": "5ff304f1c5b4eb051d21ffcbb01d1d8841596f02e26931c3b09b4191bce86164"
+  },
+  "0232-front-lever-pull-up-tuck.webp": {
+   "file": "0232-front-lever-pull-up-tuck.3f7735b74bea.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 49230,
+   "sha256": "3f7735b74bea14b11ffa62de49aa4275cc1053c029d0b1865e6bcf8292b59124"
+  },
+  "0233-hollow-hold.webp": {
+   "file": "0233-hollow-hold.129451bfd9c1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 31184,
+   "sha256": "129451bfd9c11caded1d3adc80436be043c2cdde668a5a34c2cccaf3534a94a1"
+  },
+  "0234-human-flag-a-una-gamba.webp": {
+   "file": "0234-human-flag-a-una-gamba.7d8998ea2176.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 42514,
+   "sha256": "7d8998ea2176862ada5d580c22c2d813367b53e1279298d2a3cd9e050a7b28de"
+  },
+  "0235-leg-curl-in-piedi-a-una-gamba.webp": {
+   "file": "0235-leg-curl-in-piedi-a-una-gamba.f231495d1c60.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 63366,
+   "sha256": "f231495d1c60bb91bf35c6c2eaedda642d101f7a1f1b3bc13ee0941ecb006416"
+  },
+  "0236-planche-a-una-gamba.webp": {
+   "file": "0236-planche-a-una-gamba.9a13170a73cc.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 56144,
+   "sha256": "9a13170a73ccabbd39590f5252c5316bb3bbcd3b98cc1f91718b721b95deae53"
+  },
+  "0237-calf-raise-in-piedi-a-una-gamba.webp": {
+   "file": "0237-calf-raise-in-piedi-a-una-gamba.46033dc53e13.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 85416,
+   "sha256": "46033dc53e13abe91794945f6e1934d036b5565a20d3dca12df326c5d272f35a"
+  },
+  "0238-shoulder-press-alla-macchina.webp": {
+   "file": "0238-shoulder-press-alla-macchina.b010f6dbf497.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 87500,
+   "sha256": "b010f6dbf497767f41ee2707855bf4a1035a5d6a0e97f555f606eacea26e3356"
+  },
+  "0239-curl-al-cavo-basso-con-barra-dritta.webp": {
+   "file": "0239-curl-al-cavo-basso-con-barra-dritta.aef6bc6c46d8.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 72508,
+   "sha256": "aef6bc6c46d8ad7814d454862d738d9e69f4a2bb96c228118885635c99a1ae55"
+  },
+  "0240-curl-al-cavo-basso-con-barra-ez.webp": {
+   "file": "0240-curl-al-cavo-basso-con-barra-ez.7a09c5e73fde.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 72230,
+   "sha256": "7a09c5e73fde33c97fc9dda9b37af906554d66fbf3fe568a8d5da6040e5626b0"
+  },
+  "0241-curl-al-cavo-basso-a-doppia-maniglia.webp": {
+   "file": "0241-curl-al-cavo-basso-a-doppia-maniglia.f0593aabf7c9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 81556,
+   "sha256": "f0593aabf7c90b89cf2d8a987bbce8daafb028d5147747b0d40437e63e99fc55"
+  },
+  "0242-curl-al-cavo-basso-con-maniglia-singola.webp": {
+   "file": "0242-curl-al-cavo-basso-con-maniglia-singola.0f807ee19468.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 68132,
+   "sha256": "0f807ee19468019070ed07b30b49f3a6eafd4b27a14760ebbe304a4ec5dedf21"
+  },
+  "0243-curling-delle-gambe-su-superficie-scorrevole.webp": {
+   "file": "0243-curling-delle-gambe-su-superficie-scorrevole.1558b04fcc11.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 27960,
+   "sha256": "1558b04fcc1133be3cf6cc78b5e1e3c74e6021ca8124c3931fa57d9d2b3fc4c7"
+  },
+  "0244-lat-pulldown-con-un-braccio.webp": {
+   "file": "0244-lat-pulldown-con-un-braccio.f6059a71add0.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 76798,
+   "sha256": "f6059a71add0ebad09a3563f4ce8a7a0e9e47b07247603a6e269acc6041bad7a"
+  },
+  "0245-pressa-a-45-con-piedi-alti.webp": {
+   "file": "0245-pressa-a-45-con-piedi-alti.2d00657b2ba5.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 71678,
+   "sha256": "2d00657b2ba5dc293a034052fff0c5c04b01d3d86a09b14d8731487280cc9476"
+  },
+  "g-braccia.webp": {
+   "file": "g-braccia.817447a1d456.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 67746,
+   "sha256": "817447a1d456e7cf963ce9a0064f2d8be075986a0dde5bff3476e7f383fd80af"
+  },
+  "g-core.webp": {
+   "file": "g-core.3492a885be2f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 70402,
+   "sha256": "3492a885be2f332729441520b8055b1fdf91c47b57190ae1935fe911ab1aa8bc"
+  },
+  "g-dorsali.webp": {
+   "file": "g-dorsali.6e3e1d23ae1e.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64960,
+   "sha256": "6e3e1d23ae1ebd4136b86c94b064ac9395b3acde66fdb72d544b58b8571d1317"
+  },
+  "g-gambe.webp": {
+   "file": "g-gambe.127e7f812348.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 66436,
+   "sha256": "127e7f8123483e7c9adcc2fbb6cdc496ea9c3c6246ab6a1bfca7cf5bcc718723"
+  },
+  "g-petto.webp": {
+   "file": "g-petto.00dc1fa2fbdd.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 66854,
+   "sha256": "00dc1fa2fbddab186b438110895d6b177bda982ee834673812b21b927f523b50"
+  },
+  "g-spalle.webp": {
+   "file": "g-spalle.ca7164cf6b96.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 68322,
+   "sha256": "ca7164cf6b968afa857ed2e3bd772ea67a5efbdb15af07b6273b5d613dfb44f4"
+  },
+  "s-abduttori.webp": {
+   "file": "s-abduttori.84abcf7cf640.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 62476,
+   "sha256": "84abcf7cf640565e9808ab363cbad8c4652b60185e1a278365932c6f4f4d19c0"
+  },
+  "s-addome.webp": {
+   "file": "s-addome.4e1ff71dfd1f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64946,
+   "sha256": "4e1ff71dfd1fa1129621f991951a9f8b830f8325f8601b406df0e8fae671dcd7"
+  },
+  "s-adduttori.webp": {
+   "file": "s-adduttori.49554a576786.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 61736,
+   "sha256": "49554a576786f760505bd1b88e8c51cb8bda8fd6ef8dc538dcfda0b4abd639de"
+  },
+  "s-avambracci.webp": {
+   "file": "s-avambracci.05f646f2e3d9.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64056,
+   "sha256": "05f646f2e3d9071190da2f995e860fbcfd21ceb66156fd7294d9e63e5b41713d"
+  },
+  "s-bicipiti.webp": {
+   "file": "s-bicipiti.20af1e07da72.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 60922,
+   "sha256": "20af1e07da729c950f5c7a3e9ddf29850a178d73da52838827b7a70408ccd7fb"
+  },
+  "s-braccia-mobilita.webp": {
+   "file": "s-braccia-mobilita.febf6a073bcb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 149018,
+   "sha256": "febf6a073bcbfb9c74eb0238c1a371ba978b9ebcab4f1bdbeb4e9456a6947dba"
+  },
+  "s-core-mobilita.webp": {
+   "file": "s-core-mobilita.febf6a073bcb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 149018,
+   "sha256": "febf6a073bcbfb9c74eb0238c1a371ba978b9ebcab4f1bdbeb4e9456a6947dba"
+  },
+  "s-deltoide-anteriore.webp": {
+   "file": "s-deltoide-anteriore.72dc7671a94b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 63270,
+   "sha256": "72dc7671a94baad24c2642721e6c7b0f2ae3be3da991bed2be9b48e885cb925d"
+  },
+  "s-deltoide-laterale.webp": {
+   "file": "s-deltoide-laterale.5bb508cac3cf.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 65420,
+   "sha256": "5bb508cac3cf55a01238da32f664b4dfe067bfbfa06d1000b6c1a06873adeed9"
+  },
+  "s-deltoide-posteriore.webp": {
+   "file": "s-deltoide-posteriore.6cdef011d94b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 63230,
+   "sha256": "6cdef011d94bbc01b722f365bf3b51faf0b6faca657c0a5a00de35d3f0a5d449"
+  },
+  "s-dentato.webp": {
+   "file": "s-dentato.b38fe518d53a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64996,
+   "sha256": "b38fe518d53af173e7deb4aeccf37eaf74bc487781cae4b397e5565f712a3882"
+  },
+  "s-dorsali-mobilita.webp": {
+   "file": "s-dorsali-mobilita.febf6a073bcb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 149018,
+   "sha256": "febf6a073bcbfb9c74eb0238c1a371ba978b9ebcab4f1bdbeb4e9456a6947dba"
+  },
+  "s-erettori-spinali.webp": {
+   "file": "s-erettori-spinali.d36cf665038b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 67834,
+   "sha256": "d36cf665038b9b0a326e4123bbe3b708a83983295589b3a774431b2c7d299275"
+  },
+  "s-femorali.webp": {
+   "file": "s-femorali.740e085a41f7.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 63238,
+   "sha256": "740e085a41f7aff17b8276662b993bb8dc94c25b4716fc652d28d8d293075bcd"
+  },
+  "s-gambe-mobilita.webp": {
+   "file": "s-gambe-mobilita.febf6a073bcb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 149018,
+   "sha256": "febf6a073bcbfb9c74eb0238c1a371ba978b9ebcab4f1bdbeb4e9456a6947dba"
+  },
+  "s-glutei.webp": {
+   "file": "s-glutei.cd8ff976e8e8.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 61920,
+   "sha256": "cd8ff976e8e8d9ea176dffcd1781f614012d9ef46a069a170636bd0fab05241e"
+  },
+  "s-grande-dorsale.webp": {
+   "file": "s-grande-dorsale.6d74b16147c3.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64082,
+   "sha256": "6d74b16147c3b977d10710f777e41dfead9cf070a66bd3417c59f09e4edb5777"
+  },
+  "s-grande-rotondo.webp": {
+   "file": "s-grande-rotondo.b3e3b3140e62.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 66330,
+   "sha256": "b3e3b3140e6272610a8a3dddbacbdfc209f7e64f6468acc72fc15dfbd7c8ed1d"
+  },
+  "s-lombari.webp": {
+   "file": "s-lombari.088f4dbe431b.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 63140,
+   "sha256": "088f4dbe431b613dc53e76f65ecc65c5430c11e7c614e1bb89df2481db7b68ad"
+  },
+  "s-obliqui.webp": {
+   "file": "s-obliqui.26d1f5655813.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 65262,
+   "sha256": "26d1f565581326526e7f2ce36a2263cf9a21a7c93b6607e1d8541e4b6a206d6c"
+  },
+  "s-parte-alta.webp": {
+   "file": "s-parte-alta.caac34f1abf2.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 65578,
+   "sha256": "caac34f1abf2d8b60c5ff243ecb2fca48371c7377d8c588a79a01c03540d8e84"
+  },
+  "s-parte-bassa.webp": {
+   "file": "s-parte-bassa.280b3ca7f744.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 64272,
+   "sha256": "280b3ca7f7448fc61b5feb841fbe65d466230e6a40bf61cc9b05e002a59f23bf"
+  },
+  "s-parte-centrale.webp": {
+   "file": "s-parte-centrale.9261e316661a.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 63846,
+   "sha256": "9261e316661ad9dcca1f90059318eb5897612df6402d3bb5002af35ee21c4f4a"
+  },
+  "s-petto-mobilita.webp": {
+   "file": "s-petto-mobilita.febf6a073bcb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 149018,
+   "sha256": "febf6a073bcbfb9c74eb0238c1a371ba978b9ebcab4f1bdbeb4e9456a6947dba"
+  },
+  "s-polpacci.webp": {
+   "file": "s-polpacci.f50f5f8887e3.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 62956,
+   "sha256": "f50f5f8887e3c57fe64d5c68341451b938ce577b59f4a58fa442974cade8e983"
+  },
+  "s-quadricipiti.webp": {
+   "file": "s-quadricipiti.1a023521bb65.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 65314,
+   "sha256": "1a023521bb652b053b828a38de6ef2aab154618f4f0a5352490b461d09954223"
+  },
+  "s-romboidi.webp": {
+   "file": "s-romboidi.d3fdb5d61bd1.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 65044,
+   "sha256": "d3fdb5d61bd167080414d27cf34d04546fde6df781018f43a7adc694e466cafe"
+  },
+  "s-spalle-mobilita.webp": {
+   "file": "s-spalle-mobilita.febf6a073bcb.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 149018,
+   "sha256": "febf6a073bcbfb9c74eb0238c1a371ba978b9ebcab4f1bdbeb4e9456a6947dba"
+  },
+  "s-tibiali-peronieri.webp": {
+   "file": "s-tibiali-peronieri.5399cac89d8f.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 61976,
+   "sha256": "5399cac89d8f270b8b9814d17b881ddb6f4f5f8b2c06047e687437b8facb4961"
+  },
+  "s-trapezio.webp": {
+   "file": "s-trapezio.d71054fa863c.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 68036,
+   "sha256": "d71054fa863c50e93c46470923f7c66d718e185756df04e322db208595098bfb"
+  },
+  "s-tricipiti.webp": {
+   "file": "s-tricipiti.145c5972ac25.webp",
+   "release": "esercizi-2026-12-31",
+   "byte": 61946,
+   "sha256": "145c5972ac25b781afd20b5ceaea5252d3f3ddb20c73135c0306552ff5e87bcc"
+  }
+ }
+}
