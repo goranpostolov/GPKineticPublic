@@ -219,20 +219,23 @@ village) are added by hand for a few areas.
 
 ## Exercise catalogue — by GPKinetic
 
-Exercises, muscle groups and ready-made workouts, with their images and translations. It is **not** under the ODbL: the
-texts and the images are licensed under **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). Credit:
+Exercises (244) and muscle groups (37), with their images and translations. The same package can also carry
+ready-made workouts (0 at the moment) and supplements (0 at the moment): once published here, the app shows
+them without an update of the app itself. The catalogue is **not** under the ODbL: the texts and the images are licensed under **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). Credit:
 "GPKinetic exercise catalogue, https://github.com/goranpostolov/GPKineticPublic, CC BY 4.0".
 
 **The images are made with artificial intelligence** (ChatGPT and Gemini) and then edited. They are not photographs of
 real people, and they are not medical or training advice.
 
-`esercizi.json` is the index: for every file its name, the release it is attached to, its size and its SHA-256. The files
-are attached one by one to their own releases ([`esercizi-2026-12-31`](../../releases/tag/esercizi-2026-12-31)); a new release has only what changed.
+`esercizi.json` is the index: for every file its name, the release it is attached to, its size and its SHA-256. The files,
+images included, are not in a folder of this repository: they are attached one by one to their own releases, under
+"Assets" ([`esercizi-2026-12-31`](../../releases/tag/esercizi-2026-12-31), [`esercizi-2026-12-31-2`](../../releases/tag/esercizi-2026-12-31-2)). A new release has only what changed. The images of the exercises start with their number, those of
+the muscle groups with `g-` and `s-`.
 
 | what | files | size |
 |---|---|---|
-| exercises, muscle groups and workouts (`esercizi-base`) | 1 | 3.3 MB |
-| translations, one file per language (`esercizi-<language>`) | 36 | 4.5 MB |
+| exercises and muscle groups (`esercizi-base`) | 1 | 1.2 MB |
+| translations, one file per language (`esercizi-<language>`) | 36 | 4.0 MB |
 | images (WebP, transparent background) | 281 | 16.4 MB |
 
 ## 3D model of the muscles — from Z-Anatomy

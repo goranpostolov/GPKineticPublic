@@ -1,230 +1,236 @@
 {
  "formato": 1,
- "versione": "bbc2b5bffc4c126f",
+ "versione": "726913966f293d60",
  "pubblicato": "2026-12-31",
  "repository": "goranpostolov/GPKineticPublic",
+ "contenuto": {
+  "esercizi": 244,
+  "gruppi": 37,
+  "schede": 0,
+  "integratori": 0
+ },
  "base": {
-  "file": "esercizi-base.50dcee874bf0.json",
-  "release": "esercizi-2026-12-31",
-  "byte": 3297757,
-  "sha256": "50dcee874bf0f08288389213d1cb1edfcf32fcdc31099da582252943e926dcea"
+  "file": "esercizi-base.549c8a54a360.json",
+  "release": "esercizi-2026-12-31-2",
+  "byte": 1229433,
+  "sha256": "549c8a54a360a6738c4f3d62e5a683cc5d4c41615eaf606e40dc105da9d82aca"
  },
  "lingue": {
   "be": {
-   "file": "esercizi-be.4c9128436071.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 170471,
-   "sha256": "4c9128436071c456845f0df692426b10f1be31ca4b654433189dda96b3130a89"
+   "file": "esercizi-be.bf5f7d165148.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 155031,
+   "sha256": "bf5f7d16514884d32308fdb85c2b8a4b059acbc89c1013f72e1e2f7addc05c83"
   },
   "bg": {
-   "file": "esercizi-bg.1fe4fd927a25.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 172181,
-   "sha256": "1fe4fd927a25bf0975d27c19b6bb4aad394f349fa6d380cba6016be5c081104a"
+   "file": "esercizi-bg.2de42861d6c5.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 156880,
+   "sha256": "2de42861d6c52749ab74467bb5586c784de304bb671de32360f80a9b12a78c78"
   },
   "bs": {
-   "file": "esercizi-bs.a560645d2461.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 106656,
-   "sha256": "a560645d2461a16fc905629fbe215144ce27bae5b79bee1e883256581bab8e6c"
+   "file": "esercizi-bs.9bb52e4d785e.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 95302,
+   "sha256": "9bb52e4d785edeb0a950e458db10c6ce242f69e5613423bc3ed5c071e64f3e97"
   },
   "cnr": {
-   "file": "esercizi-cnr.dbb602ed59ee.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 106676,
-   "sha256": "dbb602ed59eec64e2b523f74e09f26628445ce4e45068dc07da7d4b1d47d7c5f"
+   "file": "esercizi-cnr.5325a2f50d0b.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 95313,
+   "sha256": "5325a2f50d0b723d3618760089f93bd94f66057a344d029589ffe328345991fc"
   },
   "cs": {
-   "file": "esercizi-cs.77155725db40.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 109321,
-   "sha256": "77155725db40dec8bd3f15c30947ba6c678e721ed947a209aaff5118abbb8a0d"
+   "file": "esercizi-cs.0fcac3dd0fb6.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 97577,
+   "sha256": "0fcac3dd0fb658ef76ef2fb923839f8cb9161411ea18b28c38165ed594b05db6"
   },
   "da": {
-   "file": "esercizi-da.9a9e07709e2b.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 109340,
-   "sha256": "9a9e07709e2bb65369fdc3095d56ac328e2ed0defae361f17840485fa74272a0"
+   "file": "esercizi-da.6ac693981da7.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 98190,
+   "sha256": "6ac693981da7cdc48ad6a45cfc6ca56eb54d0ff3184f2d3e0b800741f71ae59f"
   },
   "de": {
-   "file": "esercizi-de.a23dfe47b24a.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 118138,
-   "sha256": "a23dfe47b24a9be26dacabf987f3979bb999222b29a45330404bd8fbba147b69"
+   "file": "esercizi-de.44811004df5d.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 106403,
+   "sha256": "44811004df5d22f006468c50d16f0b8ce936aac29539f76ab78a0183987020bd"
   },
   "el": {
-   "file": "esercizi-el.10baa5fb62d8.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 180709,
-   "sha256": "10baa5fb62d8b9b3863a10a799559b535350927dbbb529610bb061ff8359cfb6"
+   "file": "esercizi-el.4b71d00c0029.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 164693,
+   "sha256": "4b71d00c00292014dc1ad9c2e58cc9c39a863890438a17f9106b891a343a0b89"
   },
   "en": {
-   "file": "esercizi-en.4ec829db7fa7.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 109465,
-   "sha256": "4ec829db7fa72064cde37a6f87c26053c5e15eb66bcc3d268f499fea3b54fb4a"
+   "file": "esercizi-en.72a22e73f2f0.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 98321,
+   "sha256": "72a22e73f2f0ce86607b5b4a99aea684b452463167de97d28f197456515282dc"
   },
   "es": {
-   "file": "esercizi-es.f3d215303d10.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 114531,
-   "sha256": "f3d215303d10620f9f3f087225473097140d6d2b6036de7ef06f755d068d85b8"
+   "file": "esercizi-es.fc78c189b9d0.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 102663,
+   "sha256": "fc78c189b9d07562b1977283352124fde55357321222a50c813866a3bee7ee9a"
   },
   "et": {
-   "file": "esercizi-et.b40ccade3356.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 106075,
-   "sha256": "b40ccade33564d25db6e1b73b29a980a822697dd74878e2b17aaba94c387bc9a"
+   "file": "esercizi-et.747e54eea306.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 94729,
+   "sha256": "747e54eea306d9a6cb94f1b05513c7ab7c100f011a051baed34d326a627d32f5"
   },
   "fi": {
-   "file": "esercizi-fi.c82a7096ce4f.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 112051,
-   "sha256": "c82a7096ce4f95c9aa3e8863f74c3f869b928a0d938a1afb1dd870c8d1420289"
+   "file": "esercizi-fi.079478f636cc.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 100589,
+   "sha256": "079478f636ccde8839cf42745345414aa7a556b35791a643c95d59d350bcbf1b"
   },
   "fo": {
-   "file": "esercizi-fo.5df67172d2ce.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 114651,
-   "sha256": "5df67172d2ce3eb0655643039040749f7af7438ee349842f441c3948dabaeade"
+   "file": "esercizi-fo.128aa4bdab44.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 102840,
+   "sha256": "128aa4bdab4485949ee80c6cfc528d73a71d07208efa244f6679334046792551"
   },
   "fr": {
-   "file": "esercizi-fr.a30a006b4277.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 117969,
-   "sha256": "a30a006b42772f122828d15b5357e3d5c05b5eb164313e763feef4e340bff1e8"
+   "file": "esercizi-fr.c0414cb67940.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 105870,
+   "sha256": "c0414cb67940b39626681bce901417a566385321fef02fe6197cdff469a89e57"
   },
   "ga": {
-   "file": "esercizi-ga.d99dc7831935.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 125103,
-   "sha256": "d99dc78319355eba73ac3a22d0f59aa48514c7042cad24ed485001a342447816"
+   "file": "esercizi-ga.cd19f6544017.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 113237,
+   "sha256": "cd19f6544017f6f7cb7f1251b0434d02e89b2b161d5881710a8f086f0af198f9"
   },
   "hr": {
-   "file": "esercizi-hr.b60088032191.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 106778,
-   "sha256": "b600880321912cdbfab5e0f4da7e076a16416b356663c68c4e15a43e574f0650"
+   "file": "esercizi-hr.3f040e299cc6.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 95301,
+   "sha256": "3f040e299cc69c5fb5944f4f83dbfe798e0a5994f057f45270a3b98a99166b8f"
   },
   "hu": {
-   "file": "esercizi-hu.bccb4becdd64.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 117963,
-   "sha256": "bccb4becdd6480277654855134ce1df98238fde8c7558049fd6dac2e7852c112"
+   "file": "esercizi-hu.09af182b9054.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 106310,
+   "sha256": "09af182b9054ece9f45b4df49615efec27ec60a5c2b467000a5f5b8ae9da9546"
   },
   "is": {
-   "file": "esercizi-is.75cdccb6933c.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 118419,
-   "sha256": "75cdccb6933c41facf00d9ca9fe037b064f66d994b41a1232c3f5d5fbb564649"
+   "file": "esercizi-is.61be317cc78a.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 106560,
+   "sha256": "61be317cc78a7534e4f9a75e3d999d5f5b2481145ba78015592c4e0a8a40b3c2"
   },
   "it": {
-   "file": "esercizi-it.37c598ccaa26.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 111862,
-   "sha256": "37c598ccaa26330f7608d9d3b11fe3fb98996c63a9299b8858f38175f612280e"
+   "file": "esercizi-it.a12da1e453ae.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 100481,
+   "sha256": "a12da1e453aeac197ce37164afde9f715cfda9256e0b2a8173b467052f30b7a6"
   },
   "lt": {
-   "file": "esercizi-lt.e648309a8447.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 113230,
-   "sha256": "e648309a8447a443166680ace38d1e5fb48b681ded059102ff573c1e9565dfcb"
+   "file": "esercizi-lt.16b6e33775be.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 100943,
+   "sha256": "16b6e33775be0a02422f386c255727e90d4d3d1df0d2f4f13f87c78e1388c938"
   },
   "lv": {
-   "file": "esercizi-lv.3267c28d3bfc.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 113977,
-   "sha256": "3267c28d3bfcf9bdf2f9a6c46fae86c0ef98209261dbde83973ce6fbb3c4d546"
+   "file": "esercizi-lv.b491f762db7a.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 101490,
+   "sha256": "b491f762db7a9c3605697dca2f56bd70dd20b31feb2b860f3e12423f730545db"
   },
   "mk": {
-   "file": "esercizi-mk.a18104369cfb.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 172854,
-   "sha256": "a18104369cfbbb703ff87d962797f4464b63004d5637e5502a4e01e331e630c1"
+   "file": "esercizi-mk.2d1be285f960.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 157842,
+   "sha256": "2d1be285f9601508fe5a919523ad950b879555c5e3782cdfbc80606ab55cc804"
   },
   "mt": {
-   "file": "esercizi-mt.e106484c98bf.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 116778,
-   "sha256": "e106484c98bf3de8543a595e3d5af155e239e876e8a91bc1a04aab1f0a75f9eb"
+   "file": "esercizi-mt.0ebf45e9598e.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 104982,
+   "sha256": "0ebf45e9598eff694ec73a4247f2dcd7e7848767f31df2f78257f0b6aa14e53d"
   },
   "nb": {
-   "file": "esercizi-nb.ab43f202c4b4.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 107555,
-   "sha256": "ab43f202c4b4b24ff211fcfa1457f67e15464d11e06ca7ab14ccd0cc95ea85d8"
+   "file": "esercizi-nb.1801a88e0293.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 96282,
+   "sha256": "1801a88e0293022ad8d2f88f6c3fdb2e7bd42d167dd259b1ac9c49fca615a825"
   },
   "nl": {
-   "file": "esercizi-nl.d33507019237.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 113167,
-   "sha256": "d33507019237eab957893b5d3dc1e105988580a1b24f215cdd0c0ede95e37e3c"
+   "file": "esercizi-nl.aed8445307b3.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 101643,
+   "sha256": "aed8445307b3117df669161033a35cb95041d2fe317fdb3c81bd766237e02ab7"
   },
   "pl": {
-   "file": "esercizi-pl.3f957aaa2752.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 114464,
-   "sha256": "3f957aaa27527c9fb1799c6a4df134de6ad6c67fc2b90487689684ff7eeabf52"
+   "file": "esercizi-pl.3c4d447390df.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 102120,
+   "sha256": "3c4d447390dfd0b1d3a71b5dc1fe47fafb47202275d5397558bf28ab963e2eb6"
   },
   "pt": {
-   "file": "esercizi-pt.eb44e16bf851.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 113107,
-   "sha256": "eb44e16bf85108b72983ba6342ebfda82cbcb410f2047c823396d89e7f6f30a1"
+   "file": "esercizi-pt.d9902f549c5b.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 101275,
+   "sha256": "d9902f549c5b1e322fd442a219e7a6b770508ccfb3bb5dcbdc4caf92daea665c"
   },
   "ro": {
-   "file": "esercizi-ro.c378b029e27e.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 116822,
-   "sha256": "c378b029e27e674b8a73af91aaa92c5ee595ab7f866e70852d46effd815d02a3"
+   "file": "esercizi-ro.80d4faee0d21.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 104994,
+   "sha256": "80d4faee0d2158db475dffb6e5fa2d385cd9cf3d8dc1726066c8380795256222"
   },
   "ru": {
-   "file": "esercizi-ru.b55245143432.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 165154,
-   "sha256": "b552451434324c83470af0d5714fd3d82454a43c08e8c5d328a319d5de5f0b92"
+   "file": "esercizi-ru.f5e09f8cb353.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 149759,
+   "sha256": "f5e09f8cb353ebeb0adaffcc8fca58b66498fb2fcd7d08c735ad7bfe542c7933"
   },
   "sk": {
-   "file": "esercizi-sk.770c81128748.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 109377,
-   "sha256": "770c81128748b2d4f80c1264ad1a758bba246ce44e7241db8770500c6a9461ef"
+   "file": "esercizi-sk.29bef6108892.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 97515,
+   "sha256": "29bef6108892c70f8302f8a2dd27d24606b2d1e162b31275276bb2387b756aab"
   },
   "sl": {
-   "file": "esercizi-sl.8aabed9999d5.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 105589,
-   "sha256": "8aabed9999d5fddcf4d3dc874981760cb6103dea7924b66a395e26461a5e2a35"
+   "file": "esercizi-sl.2911acaeb691.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 94124,
+   "sha256": "2911acaeb6915e86d37bd2ab53a03aa4ae0fbf8dab50d047b7c892ed32bbeba3"
   },
   "sq": {
-   "file": "esercizi-sq.75e1cc73271f.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 117412,
-   "sha256": "75e1cc73271f17bd7a11e22f8cd3ba0433031ad2b77fcabd028c9cf85a0c7bd3"
+   "file": "esercizi-sq.a8d99222df32.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 105402,
+   "sha256": "a8d99222df3277d6551e98152264175e19c5ded7b7a8333dc16791b57d22fc73"
   },
   "sr": {
-   "file": "esercizi-sr.47595c5cd983.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 158575,
-   "sha256": "47595c5cd9830802c3eed9435af9b8d4086ac072a657827bd853820aff4fd404"
+   "file": "esercizi-sr.a81c2100eb1e.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 143983,
+   "sha256": "a81c2100eb1ebdbde72bcc8d88002240f1276851df1fb65f1f9da987a13122b6"
   },
   "sv": {
-   "file": "esercizi-sv.cd5a84da9dd8.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 112193,
-   "sha256": "cd5a84da9dd8e821314bc4a4d629a08ba91a6e40265f1b746e128e1305690f76"
+   "file": "esercizi-sv.124dc3fdfc1b.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 100741,
+   "sha256": "124dc3fdfc1b7a81863c5181e535131a9aed7d65f3446aaa7169a96b7c999e51"
   },
   "tr": {
-   "file": "esercizi-tr.80c2c7af8ef1.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 108787,
-   "sha256": "80c2c7af8ef1b675ec27f40bd62afcf4bfead49c53eef22c0f2912be949d26b4"
+   "file": "esercizi-tr.a25287f78814.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 97018,
+   "sha256": "a25287f78814a77b3aa37accaaa866c6002a7a6803a8e6f271159c4c22749480"
   },
   "uk": {
-   "file": "esercizi-uk.988be2deec57.json",
-   "release": "esercizi-2026-12-31",
-   "byte": 167215,
-   "sha256": "988be2deec572294c7f555ce58f223f7369330190d66fd919e54ff6fe2a0253c"
+   "file": "esercizi-uk.b8cc2b30bb48.json",
+   "release": "esercizi-2026-12-31-2",
+   "byte": 151561,
+   "sha256": "b8cc2b30bb4842d1b53b07b129a4736eb9f4ebab37c5671cc4b6057815656a54"
   }
  },
  "figure": {
